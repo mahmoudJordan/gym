@@ -270,7 +270,7 @@ export async function resetAll(): Promise<void> {
 // ---------- Sync support (used by src/store/auth.ts) ----------
 
 /** Queue every local record for upload: first sign-in on a device, or after an import. */
-export async function enqueueAll(): Promise<void> {
+export async function enqueueAll(opts: { settings?: boolean } = {}): Promise<void> {
   const [sessions, sets, settings] = await Promise.all([db.sessions.toArray(), db.setLogs.toArray(), getSettings()])
   const now = Date.now()
   const { id: _id, onboardingDone: _o, ...synced } = settings
@@ -279,7 +279,7 @@ export async function enqueueAll(): Promise<void> {
   await db.outbox.bulkAdd([
     ...sessions.filter((s) => s.status !== 'active').map((s): OutboxEntry => ({ type: 'session', op: 'put', recordId: s.id, data: s, createdAt: now })),
     ...sets.map((s): OutboxEntry => ({ type: 'set', op: 'put', recordId: s.id, data: s, createdAt: now })),
-    { type: 'settings', op: 'put', recordId: 'settings', data: synced, createdAt: now },
+    ...(opts.settings === false ? [] : [{ type: 'settings', op: 'put', recordId: 'settings', data: synced, createdAt: now } satisfies OutboxEntry]),
   ])
   notify()
 }

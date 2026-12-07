@@ -83,7 +83,9 @@ export const useAuth = create<AuthStore>((set, get) => {
     login: async (email, password) => {
       const { user } = await api.login(email, password)
       set({ user, error: null })
-      await dbApi.enqueueAll() // merge what this device has into the account
+      // Merge this device's workouts into the account, but let the account's settings win:
+      // a fresh device must not overwrite the saved program and training days with defaults.
+      await dbApi.enqueueAll({ settings: false })
       await get().sync()
     },
 

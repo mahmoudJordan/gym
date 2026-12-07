@@ -23,7 +23,8 @@ test('live app loads, registers the service worker and reaches the API', async (
 
   await page.getByRole('button', { name: 'Continue' }).click()
   await page.getByRole('button', { name: 'Continue' }).click()
-  await page.getByRole('button', { name: "Let's lift" }).click()
+  await page.getByRole('button', { name: 'Continue' }).click()
+  await page.getByRole('button', { name: 'Not now' }).click()
   await expect(page.getByRole('tablist', { name: 'This week' })).toBeVisible()
   await page.screenshot({ path: testInfo.outputPath('live-today.png') })
   expect(errors).toEqual([])

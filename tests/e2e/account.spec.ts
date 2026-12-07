@@ -5,7 +5,8 @@ async function onboard(page: Page) {
   await expect(page.getByText('Welcome to')).toBeVisible()
   await page.getByRole('button', { name: 'Continue' }).click()
   await page.getByRole('button', { name: 'Continue' }).click()
-  await page.getByRole('button', { name: "Let's lift" }).click()
+  await page.getByRole('button', { name: 'Continue' }).click()
+  await page.getByRole('button', { name: 'Not now' }).click()
 }
 
 test('onboarding lets the user pick training days and the week strip follows them', async ({ page }) => {
@@ -16,8 +17,9 @@ test('onboarding lets the user pick training days and the week strip follows the
   await expect(page.getByText('we suggest Upper / Lower')).toBeVisible()
   await page.getByRole('button', { name: 'Continue' }).click()
   await expect(page.getByRole('heading', { name: 'Upper / Lower' })).toBeVisible()
-  await page.getByRole('button', { name: "Let's lift" }).click()
-  await expect(page.getByRole('tab', { name: /^Mon .*, rest$/ })).toBeVisible()
+  await page.getByRole('button', { name: 'Continue' }).click()
+  await page.getByRole('button', { name: 'Not now' }).click()
+  await expect(page.getByRole('tab', { name: /^Mon .*, (rest|today)$/ })).toBeVisible()
   await expect(page.getByRole('tab', { name: /^Tue .*, (today|missed|upcoming|done)$/ })).toBeVisible()
   await page.getByRole('tab', { name: /^Sun / }).click()
   await expect(page.getByRole('heading', { name: /Lower|Upper/ })).toBeVisible()
@@ -67,5 +69,40 @@ test('create an account, log a workout, and see it synced on a fresh device', as
   await expect(page2.getByText(/Synced/)).toBeVisible({ timeout: 10_000 })
   await page2.getByRole('link', { name: 'Progress' }).click()
   await expect(page2.getByTestId('workouts-count')).toHaveText('1')
+  await ctx2.close()
+})
+
+test('onboarding offers an account; a second device signing in there gets the saved program', async ({ browser }) => {
+  const email = `e2e-onb-${Date.now()}@example.com`
+  const password = 'correct-horse-battery'
+
+  // Device 1: choose four days (Upper / Lower), then create the account on the last onboarding step.
+  const ctx1 = await browser.newContext()
+  const page = await ctx1.newPage()
+  await page.goto('/')
+  await page.getByRole('button', { name: 'Continue' }).click()
+  await page.getByRole('button', { name: 'Tue' }).click()
+  await page.getByRole('button', { name: 'Continue' }).click()
+  await expect(page.getByRole('heading', { name: 'Upper / Lower' })).toBeVisible()
+  await page.getByRole('button', { name: 'Continue' }).click()
+  await expect(page.getByRole('heading', { name: 'Save your progress' })).toBeVisible()
+  await page.getByLabel('Email').fill(email)
+  await page.getByLabel(/Password/).fill(password)
+  await page.getByRole('button', { name: 'Create account', exact: true }).last().click()
+  await expect(page.getByText('Upper / Lower')).toBeVisible()
+  await page.getByRole('link', { name: 'Settings' }).click()
+  await expect(page.getByText(/· synced/)).toBeVisible({ timeout: 10_000 })
+  await ctx1.close()
+
+  // Device 2: skip straight to the account step and sign in; the account's program wins over the defaults.
+  const ctx2 = await browser.newContext()
+  const page2 = await ctx2.newPage()
+  await page2.goto('/')
+  await page2.getByRole('button', { name: 'Skip' }).click()
+  await page2.getByRole('button', { name: 'Sign in', exact: true }).first().click()
+  await page2.getByLabel('Email').fill(email)
+  await page2.getByLabel(/Password/).fill(password)
+  await page2.getByRole('button', { name: 'Sign in', exact: true }).last().click()
+  await expect(page2.getByText('Upper / Lower')).toBeVisible()
   await ctx2.close()
 })

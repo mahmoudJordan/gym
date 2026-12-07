@@ -6,8 +6,9 @@ import { useSettings } from '../store/settings'
 import { Button } from '../components/Button'
 import { DayPicker } from '../components/DayPicker'
 import { suggestProgramId } from '../lib/schedule'
+import { AccountForm } from '../components/AccountForm'
 
-/** First run only: units, available days, confirm program. Skippable with defaults. */
+/** First run only: units, available days, confirm program, then an account so workouts reach the server. Skippable with defaults. */
 export function Onboarding() {
   const update = useSettings((s) => s.update)
   const [step, setStep] = useState(0)
@@ -16,8 +17,18 @@ export function Onboarding() {
   const [programId, setProgramId] = useState(PROGRAMS[0].id)
   const program = PROGRAMS.find((p) => p.id === programId) ?? PROGRAMS[0]
 
-  const finish = (opts?: { defaults: boolean }) => {
-    void update(opts?.defaults ? { onboardingDone: true } : { units, programId, trainingDays: days, onboardingDone: true })
+  const [useDefaults, setUseDefaults] = useState(false)
+  const ACCOUNT = 3
+
+  const finish = (mode?: 'login' | 'signup') => {
+    // Signing in to an existing account pulls its settings and ends onboarding by itself; keep those.
+    if (mode === 'login' && useSettings.getState().settings.onboardingDone) return
+    void update(useDefaults ? { onboardingDone: true } : { units, programId, trainingDays: days, onboardingDone: true })
+  }
+  const skip = () => {
+    if (step === ACCOUNT) return finish()
+    setUseDefaults(true)
+    setStep(ACCOUNT)
   }
   const toStep = (n: number) => {
     if (n === 2) setProgramId(suggestProgramId(PROGRAMS, days.length))
@@ -27,17 +38,17 @@ export function Onboarding() {
   return (
     <div className="phone flex flex-col min-h-dvh safe-top">
       <div className="flex items-center justify-between px-5 pt-5">
-        <div className="flex gap-2" role="group" aria-label={`Step ${step + 1} of 3`}>
-          {[0, 1, 2].map((i) => (
+        <div className="flex gap-2" role="group" aria-label={`Step ${step + 1} of 4`}>
+          {[0, 1, 2, 3].map((i) => (
             <span key={i} className={`h-2 rounded-full transition-all ${i === step ? 'w-8 bg-volt' : 'w-2 bg-card-3'}`} />
           ))}
         </div>
-        <button type="button" className="tap px-3 text-muted font-semibold" onClick={() => finish({ defaults: true })}>
-          Skip
+        <button type="button" className="tap px-3 text-muted font-semibold" onClick={skip}>
+          {step === ACCOUNT ? 'Not now' : 'Skip'}
         </button>
       </div>
 
-      <div className="flex-1 px-5 pt-8 overflow-hidden">
+      <div className="flex-1 px-5 pt-8 overflow-x-hidden overflow-y-auto">
         <AnimatePresence mode="wait" initial={false}>
           <motion.div key={step} initial={{ x: 40, opacity: 0 }} animate={{ x: 0, opacity: 1 }} exit={{ x: -40, opacity: 0 }} transition={{ duration: 0.22 }}>
             {step === 0 && (
@@ -89,19 +100,30 @@ export function Onboarding() {
                 </div>
               </>
             )}
+            {step === ACCOUNT && (
+              <div className="flex flex-col gap-4">
+                <div>
+                  <h1 className="display text-5xl leading-none">Save your progress</h1>
+                  <p className="text-ink-2 mt-4 text-lg">Create a free account so every workout is backed up and follows you to a new phone. Without one, your history lives only on this device.</p>
+                </div>
+                <AccountForm onSuccess={finish} />
+              </div>
+            )}
           </motion.div>
         </AnimatePresence>
       </div>
 
       <div className="px-5 pb-6 pt-3 safe-bottom flex gap-3">
         {step > 0 && (
-          <Button size="lg" onClick={() => setStep(step - 1)} className="w-28">
+          <Button size="lg" onClick={() => { setStep(useDefaults ? 0 : step - 1); setUseDefaults(false) }} className={step === ACCOUNT ? 'w-full' : 'w-28'}>
             Back
           </Button>
         )}
-        <Button variant="primary" size="lg" full disabled={step === 1 && days.length === 0} onClick={() => (step < 2 ? toStep(step + 1) : finish())}>
-          {step < 2 ? 'Continue' : "Let's lift"}
-        </Button>
+        {step !== ACCOUNT && (
+          <Button variant="primary" size="lg" full disabled={step === 1 && days.length === 0} onClick={() => toStep(step + 1)}>
+            Continue
+          </Button>
+        )}
       </div>
     </div>
   )
