@@ -1,0 +1,2931 @@
+[
+  {
+    "id": "squat",
+    "name": "Squat",
+    "kind": "weighted",
+    "equipment": "barbell",
+    "weightStepKg": 5,
+    "startWeightKg": 20,
+    "primaryMuscles": [
+      "quads"
+    ],
+    "secondaryMuscles": [
+      "glutes",
+      "hamstrings",
+      "core"
+    ],
+    "cues": [
+      "Bar on upper back, feet shoulder-width, toes slightly out",
+      "Brace your core like someone is about to poke your stomach",
+      "Sit down between your knees, not back onto a chair",
+      "Go until thighs are at least parallel to the floor",
+      "Drive the floor away and stand tall"
+    ],
+    "mistakes": [
+      "Knees caving inward on the way up",
+      "Heels lifting off the floor"
+    ],
+    "animation": {
+      "type": "frames",
+      "src": [
+        "anim/squat/0.jpg",
+        "anim/squat/1.jpg"
+      ]
+    },
+    "alternativeIds": [
+      "goblet-squat",
+      "dumbbell-squat",
+      "smith-squat",
+      "hack-squat",
+      "split-squat"
+    ]
+  },
+  {
+    "id": "goblet-squat",
+    "name": "Goblet squat",
+    "kind": "weighted",
+    "equipment": "dumbbell",
+    "weightStepKg": 5,
+    "startWeightKg": 10,
+    "primaryMuscles": [
+      "quads"
+    ],
+    "secondaryMuscles": [
+      "glutes",
+      "core"
+    ],
+    "cues": [
+      "Hold one dumbbell vertically against your chest",
+      "Elbows point down, chest up",
+      "Squat until elbows touch the inside of your knees",
+      "Push through the whole foot to stand"
+    ],
+    "mistakes": [
+      "Letting the dumbbell drift away from the chest",
+      "Rounding the upper back"
+    ],
+    "animation": {
+      "type": "frames",
+      "src": [
+        "anim/goblet-squat/0.jpg",
+        "anim/goblet-squat/1.jpg"
+      ]
+    },
+    "alternativeIds": [
+      "squat",
+      "dumbbell-squat",
+      "bodyweight-squat",
+      "split-squat"
+    ]
+  },
+  {
+    "id": "bench-press",
+    "name": "Bench press",
+    "kind": "weighted",
+    "equipment": "barbell",
+    "weightStepKg": 2.5,
+    "startWeightKg": 20,
+    "primaryMuscles": [
+      "chest"
+    ],
+    "secondaryMuscles": [
+      "shoulders",
+      "triceps"
+    ],
+    "cues": [
+      "Eyes under the bar, feet flat on the floor",
+      "Squeeze shoulder blades together and down",
+      "Lower the bar to your lower chest with control",
+      "Press up and slightly back toward the rack",
+      "Keep wrists straight over elbows"
+    ],
+    "mistakes": [
+      "Bouncing the bar off the chest",
+      "Flaring elbows straight out to the sides"
+    ],
+    "animation": {
+      "type": "frames",
+      "src": [
+        "anim/bench-press/0.jpg",
+        "anim/bench-press/1.jpg"
+      ]
+    },
+    "alternativeIds": [
+      "dumbbell-bench-press",
+      "machine-chest-press",
+      "floor-press",
+      "push-up"
+    ]
+  },
+  {
+    "id": "dumbbell-bench-press",
+    "name": "Dumbbell bench press",
+    "kind": "weighted",
+    "equipment": "dumbbell",
+    "weightStepKg": 2.5,
+    "startWeightKg": 10,
+    "primaryMuscles": [
+      "chest"
+    ],
+    "secondaryMuscles": [
+      "shoulders",
+      "triceps"
+    ],
+    "cues": [
+      "Kick the dumbbells up with your knees as you lie back",
+      "Shoulder blades pinched, feet flat",
+      "Lower until elbows are just below the bench",
+      "Press up and slightly together"
+    ],
+    "mistakes": [
+      "Clanging the dumbbells together at the top",
+      "Dropping the weights off to the side at the end of the set"
+    ],
+    "animation": {
+      "type": "frames",
+      "src": [
+        "anim/dumbbell-bench-press/0.jpg",
+        "anim/dumbbell-bench-press/1.jpg"
+      ]
+    },
+    "alternativeIds": [
+      "bench-press",
+      "floor-press",
+      "machine-chest-press",
+      "push-up"
+    ]
+  },
+  {
+    "id": "lat-pulldown",
+    "name": "Lat pulldown",
+    "kind": "weighted",
+    "equipment": "cable",
+    "weightStepKg": 2.5,
+    "startWeightKg": 25,
+    "primaryMuscles": [
+      "lats"
+    ],
+    "secondaryMuscles": [
+      "biceps",
+      "upper back"
+    ],
+    "cues": [
+      "Grip just wider than shoulders, thighs locked under the pad",
+      "Lean back slightly and lift your chest",
+      "Pull elbows down and back toward your hips",
+      "Bar touches the top of the chest",
+      "Let the arms fully straighten on the way up"
+    ],
+    "mistakes": [
+      "Pulling the bar behind the neck",
+      "Using body swing to move the weight"
+    ],
+    "animation": {
+      "type": "frames",
+      "src": [
+        "anim/lat-pulldown/0.jpg",
+        "anim/lat-pulldown/1.jpg"
+      ]
+    },
+    "alternativeIds": [
+      "pull-up",
+      "chin-up",
+      "straight-arm-pulldown",
+      "dumbbell-pullover",
+      "inverted-row"
+    ]
+  },
+  {
+    "id": "chin-up",
+    "name": "Chin-up",
+    "kind": "bodyweight",
+    "equipment": "bodyweight",
+    "weightStepKg": 2.5,
+    "primaryMuscles": [
+      "lats"
+    ],
+    "secondaryMuscles": [
+      "biceps",
+      "upper back"
+    ],
+    "cues": [
+      "Palms facing you, hands shoulder-width",
+      "Start from a dead hang with shoulders pulled down",
+      "Pull until your chin passes the bar",
+      "Lower with control to a full hang"
+    ],
+    "mistakes": [
+      "Kicking or swinging the legs",
+      "Stopping halfway on the way down"
+    ],
+    "animation": {
+      "type": "frames",
+      "src": [
+        "anim/chin-up/0.jpg",
+        "anim/chin-up/1.jpg"
+      ]
+    },
+    "alternativeIds": [
+      "pull-up",
+      "lat-pulldown",
+      "inverted-row"
+    ]
+  },
+  {
+    "id": "lateral-raise",
+    "name": "Dumbbell shoulder raise",
+    "kind": "weighted",
+    "equipment": "dumbbell",
+    "weightStepKg": 2.5,
+    "startWeightKg": 4,
+    "primaryMuscles": [
+      "shoulders"
+    ],
+    "secondaryMuscles": [
+      "traps"
+    ],
+    "cues": [
+      "Light dumbbells at your sides, slight bend in the elbows",
+      "Raise out to the sides until arms are level with the floor",
+      "Lead with the elbows, pinkies slightly higher than thumbs",
+      "Lower slowly over two seconds"
+    ],
+    "mistakes": [
+      "Shrugging the shoulders up toward the ears",
+      "Swinging the weight up with the hips"
+    ],
+    "animation": {
+      "type": "frames",
+      "src": [
+        "anim/lateral-raise/0.jpg",
+        "anim/lateral-raise/1.jpg"
+      ]
+    },
+    "alternativeIds": [
+      "cable-lateral-raise",
+      "band-lateral-raise",
+      "upright-row"
+    ]
+  },
+  {
+    "id": "cable-lateral-raise",
+    "name": "Cable lateral raise",
+    "kind": "weighted",
+    "equipment": "cable",
+    "weightStepKg": 2.5,
+    "startWeightKg": 5,
+    "primaryMuscles": [
+      "shoulders"
+    ],
+    "secondaryMuscles": [
+      "traps"
+    ],
+    "cues": [
+      "Cable at the lowest setting, handle in the far hand",
+      "Stand tall, slight bend in the working elbow",
+      "Raise the arm out to shoulder height",
+      "Control the cable back down, do not let it pull you"
+    ],
+    "mistakes": [
+      "Leaning away from the machine to cheat the weight up",
+      "Raising above shoulder height"
+    ],
+    "animation": {
+      "type": "frames",
+      "src": [
+        "anim/cable-lateral-raise/0.jpg",
+        "anim/cable-lateral-raise/1.jpg"
+      ]
+    },
+    "alternativeIds": [
+      "lateral-raise",
+      "band-lateral-raise"
+    ]
+  },
+  {
+    "id": "bicep-curl",
+    "name": "Bicep curl",
+    "kind": "weighted",
+    "equipment": "barbell",
+    "weightStepKg": 2.5,
+    "startWeightKg": 10,
+    "primaryMuscles": [
+      "biceps"
+    ],
+    "secondaryMuscles": [
+      "forearms"
+    ],
+    "cues": [
+      "Stand tall, elbows pinned to your sides",
+      "Curl the bar up without moving the elbows forward",
+      "Squeeze at the top for a second",
+      "Lower all the way until arms are straight"
+    ],
+    "mistakes": [
+      "Swinging the back to lift the bar",
+      "Stopping short of full extension at the bottom"
+    ],
+    "animation": {
+      "type": "frames",
+      "src": [
+        "anim/bicep-curl/0.jpg",
+        "anim/bicep-curl/1.jpg"
+      ]
+    },
+    "alternativeIds": [
+      "dumbbell-curl",
+      "ez-bar-curl",
+      "machine-curl",
+      "preacher-curl",
+      "incline-curl"
+    ]
+  },
+  {
+    "id": "dumbbell-curl",
+    "name": "Dumbbell curl",
+    "kind": "weighted",
+    "equipment": "dumbbell",
+    "weightStepKg": 2.5,
+    "startWeightKg": 6,
+    "primaryMuscles": [
+      "biceps"
+    ],
+    "secondaryMuscles": [
+      "forearms"
+    ],
+    "cues": [
+      "Dumbbells at your sides, palms forward",
+      "Curl both arms together, elbows still",
+      "Turn the pinky up slightly at the top",
+      "Lower slowly to straight arms"
+    ],
+    "mistakes": [
+      "Elbows drifting forward at the top",
+      "Using momentum from the hips"
+    ],
+    "animation": {
+      "type": "frames",
+      "src": [
+        "anim/dumbbell-curl/0.jpg",
+        "anim/dumbbell-curl/1.jpg"
+      ]
+    },
+    "alternativeIds": [
+      "bicep-curl",
+      "hammer-curl",
+      "incline-curl",
+      "concentration-curl"
+    ]
+  },
+  {
+    "id": "plank",
+    "name": "Plank",
+    "kind": "timed",
+    "equipment": "bodyweight",
+    "weightStepKg": 0,
+    "primaryMuscles": [
+      "core"
+    ],
+    "secondaryMuscles": [
+      "shoulders",
+      "glutes"
+    ],
+    "cues": [
+      "Forearms on the floor, elbows under shoulders",
+      "Squeeze glutes and tuck the hips slightly",
+      "Body in one straight line from head to heels",
+      "Breathe steadily, do not hold your breath"
+    ],
+    "mistakes": [
+      "Hips sagging toward the floor",
+      "Hips piked up in the air"
+    ],
+    "animation": {
+      "type": "frames",
+      "src": [
+        "anim/plank/0.jpg",
+        "anim/plank/1.jpg"
+      ]
+    },
+    "alternativeIds": [
+      "dead-bug",
+      "side-plank"
+    ]
+  },
+  {
+    "id": "dead-bug",
+    "name": "Dead bug",
+    "kind": "timed",
+    "equipment": "bodyweight",
+    "weightStepKg": 0,
+    "primaryMuscles": [
+      "core"
+    ],
+    "secondaryMuscles": [
+      "hip flexors"
+    ],
+    "cues": [
+      "Lie on your back, arms straight up, knees over hips",
+      "Press your lower back flat into the floor",
+      "Extend one arm and the opposite leg slowly",
+      "Return and switch sides, keep breathing"
+    ],
+    "mistakes": [
+      "Lower back arching off the floor",
+      "Moving too fast to feel the core working"
+    ],
+    "animation": {
+      "type": "frames",
+      "src": [
+        "anim/dead-bug/0.jpg",
+        "anim/dead-bug/1.jpg"
+      ]
+    },
+    "alternativeIds": [
+      "plank",
+      "side-plank"
+    ]
+  },
+  {
+    "id": "romanian-deadlift",
+    "name": "Deadlift (Romanian)",
+    "kind": "weighted",
+    "equipment": "barbell",
+    "weightStepKg": 5,
+    "startWeightKg": 20,
+    "primaryMuscles": [
+      "hamstrings"
+    ],
+    "secondaryMuscles": [
+      "glutes",
+      "lower back"
+    ],
+    "cues": [
+      "Hold the bar at hip height, feet hip-width",
+      "Push your hips back, soft bend in the knees",
+      "Slide the bar down your thighs, back flat",
+      "Stop when you feel a strong hamstring stretch",
+      "Drive hips forward to stand"
+    ],
+    "mistakes": [
+      "Rounding the lower back",
+      "Bending the knees too much and turning it into a squat"
+    ],
+    "animation": {
+      "type": "frames",
+      "src": [
+        "anim/romanian-deadlift/0.jpg",
+        "anim/romanian-deadlift/1.jpg"
+      ]
+    },
+    "alternativeIds": [
+      "dumbbell-rdl",
+      "deadlift",
+      "trap-bar-deadlift",
+      "single-leg-rdl",
+      "back-extension"
+    ]
+  },
+  {
+    "id": "dumbbell-rdl",
+    "name": "Dumbbell Romanian deadlift",
+    "kind": "weighted",
+    "equipment": "dumbbell",
+    "weightStepKg": 5,
+    "startWeightKg": 10,
+    "primaryMuscles": [
+      "hamstrings"
+    ],
+    "secondaryMuscles": [
+      "glutes",
+      "lower back"
+    ],
+    "cues": [
+      "Dumbbells in front of the thighs, palms facing you",
+      "Hips go back first, knees stay soft",
+      "Keep the dumbbells close to the legs",
+      "Stand up by squeezing the glutes"
+    ],
+    "mistakes": [
+      "Looking up and overextending the neck",
+      "Letting the weights drift forward away from the body"
+    ],
+    "animation": {
+      "type": "frames",
+      "src": [
+        "anim/dumbbell-rdl/0.jpg",
+        "anim/dumbbell-rdl/1.jpg"
+      ]
+    },
+    "alternativeIds": [
+      "romanian-deadlift",
+      "single-leg-rdl",
+      "nordic-curl"
+    ]
+  },
+  {
+    "id": "overhead-press",
+    "name": "Overhead press",
+    "kind": "weighted",
+    "equipment": "barbell",
+    "weightStepKg": 2.5,
+    "startWeightKg": 20,
+    "primaryMuscles": [
+      "shoulders"
+    ],
+    "secondaryMuscles": [
+      "triceps",
+      "upper chest"
+    ],
+    "cues": [
+      "Bar on the front of the shoulders, elbows slightly forward",
+      "Squeeze glutes and brace so the back does not arch",
+      "Press straight up, move your head back out of the way",
+      "Lock out with the bar over the middle of your foot",
+      "Lower to the shoulders with control"
+    ],
+    "mistakes": [
+      "Arching the lower back to push the bar up",
+      "Pressing the bar out in front instead of straight up"
+    ],
+    "animation": {
+      "type": "frames",
+      "src": [
+        "anim/overhead-press/0.jpg",
+        "anim/overhead-press/1.jpg"
+      ]
+    },
+    "alternativeIds": [
+      "dumbbell-shoulder-press",
+      "machine-shoulder-press",
+      "arnold-press"
+    ]
+  },
+  {
+    "id": "dumbbell-shoulder-press",
+    "name": "Dumbbell shoulder press",
+    "kind": "weighted",
+    "equipment": "dumbbell",
+    "weightStepKg": 2.5,
+    "startWeightKg": 8,
+    "primaryMuscles": [
+      "shoulders"
+    ],
+    "secondaryMuscles": [
+      "triceps"
+    ],
+    "cues": [
+      "Sit tall with the dumbbells at shoulder height",
+      "Palms forward, elbows slightly in front",
+      "Press up until arms are straight but not locked hard",
+      "Lower until the dumbbells are at ear level"
+    ],
+    "mistakes": [
+      "Flaring the elbows straight out to the sides",
+      "Leaning back and turning it into an incline press"
+    ],
+    "animation": {
+      "type": "frames",
+      "src": [
+        "anim/dumbbell-shoulder-press/0.jpg",
+        "anim/dumbbell-shoulder-press/1.jpg"
+      ]
+    },
+    "alternativeIds": [
+      "overhead-press",
+      "arnold-press",
+      "machine-shoulder-press"
+    ]
+  },
+  {
+    "id": "seated-cable-row",
+    "name": "Seated cable row",
+    "kind": "weighted",
+    "equipment": "cable",
+    "weightStepKg": 2.5,
+    "startWeightKg": 25,
+    "primaryMuscles": [
+      "upper back"
+    ],
+    "secondaryMuscles": [
+      "lats",
+      "biceps"
+    ],
+    "cues": [
+      "Feet on the platform, knees slightly bent",
+      "Sit tall with the chest up",
+      "Pull the handle to your belly button",
+      "Squeeze shoulder blades together at the end",
+      "Let the shoulders reach forward on the return"
+    ],
+    "mistakes": [
+      "Rocking the torso back and forth",
+      "Shrugging the shoulders up during the pull"
+    ],
+    "animation": {
+      "type": "frames",
+      "src": [
+        "anim/seated-cable-row/0.jpg",
+        "anim/seated-cable-row/1.jpg"
+      ]
+    },
+    "alternativeIds": [
+      "one-arm-dumbbell-row",
+      "chest-supported-row",
+      "bent-over-row",
+      "inverted-row"
+    ]
+  },
+  {
+    "id": "one-arm-dumbbell-row",
+    "name": "One-arm dumbbell row",
+    "kind": "weighted",
+    "equipment": "dumbbell",
+    "weightStepKg": 2.5,
+    "startWeightKg": 12,
+    "primaryMuscles": [
+      "upper back"
+    ],
+    "secondaryMuscles": [
+      "lats",
+      "biceps"
+    ],
+    "cues": [
+      "One hand and knee on a bench, back flat",
+      "Let the dumbbell hang straight down",
+      "Row the elbow up and back toward your hip",
+      "Lower all the way to a full stretch"
+    ],
+    "mistakes": [
+      "Twisting the torso to lift the weight",
+      "Pulling with the arm only, elbow flaring out"
+    ],
+    "animation": {
+      "type": "frames",
+      "src": [
+        "anim/one-arm-dumbbell-row/0.jpg",
+        "anim/one-arm-dumbbell-row/1.jpg"
+      ]
+    },
+    "alternativeIds": [
+      "seated-cable-row",
+      "chest-supported-row",
+      "bent-over-row",
+      "inverted-row"
+    ]
+  },
+  {
+    "id": "leg-press",
+    "name": "Leg press",
+    "kind": "weighted",
+    "equipment": "machine",
+    "weightStepKg": 5,
+    "startWeightKg": 40,
+    "primaryMuscles": [
+      "quads"
+    ],
+    "secondaryMuscles": [
+      "glutes",
+      "hamstrings"
+    ],
+    "cues": [
+      "Feet shoulder-width in the middle of the platform",
+      "Lower until knees reach about 90 degrees",
+      "Keep your lower back pressed against the pad",
+      "Push through the whole foot, do not lock the knees"
+    ],
+    "mistakes": [
+      "Lowering so deep the hips lift off the seat",
+      "Locking the knees hard at the top"
+    ],
+    "animation": {
+      "type": "frames",
+      "src": [
+        "anim/leg-press/0.jpg",
+        "anim/leg-press/1.jpg"
+      ]
+    },
+    "alternativeIds": [
+      "hack-squat",
+      "goblet-squat",
+      "split-squat",
+      "step-up",
+      "dumbbell-lunge"
+    ]
+  },
+  {
+    "id": "dumbbell-lunge",
+    "name": "Dumbbell lunge",
+    "kind": "weighted",
+    "equipment": "dumbbell",
+    "weightStepKg": 5,
+    "startWeightKg": 8,
+    "primaryMuscles": [
+      "quads"
+    ],
+    "secondaryMuscles": [
+      "glutes",
+      "hamstrings"
+    ],
+    "cues": [
+      "Dumbbells at your sides, stand tall",
+      "Step forward and lower until the back knee nearly touches the floor",
+      "Front shin stays roughly vertical",
+      "Push through the front heel to return",
+      "Alternate legs, count reps per leg"
+    ],
+    "mistakes": [
+      "Front knee drifting far past the toes",
+      "Leaning the torso forward"
+    ],
+    "animation": {
+      "type": "frames",
+      "src": [
+        "anim/dumbbell-lunge/0.jpg",
+        "anim/dumbbell-lunge/1.jpg"
+      ]
+    },
+    "alternativeIds": [
+      "split-squat",
+      "walking-lunge",
+      "step-up",
+      "leg-press"
+    ]
+  },
+  {
+    "id": "tricep-pushdown",
+    "name": "Tricep pushdown",
+    "kind": "weighted",
+    "equipment": "cable",
+    "weightStepKg": 2.5,
+    "startWeightKg": 15,
+    "primaryMuscles": [
+      "triceps"
+    ],
+    "secondaryMuscles": [],
+    "cues": [
+      "Cable at the top, elbows tucked at your sides",
+      "Push the bar down until arms are straight",
+      "Squeeze the triceps at the bottom",
+      "Let the bar rise only until forearms are level with the floor"
+    ],
+    "mistakes": [
+      "Elbows flaring forward on the way up",
+      "Leaning over the bar and using body weight"
+    ],
+    "animation": {
+      "type": "frames",
+      "src": [
+        "anim/tricep-pushdown/0.jpg",
+        "anim/tricep-pushdown/1.jpg"
+      ]
+    },
+    "alternativeIds": [
+      "overhead-tricep-extension",
+      "skull-crusher",
+      "bench-dip",
+      "close-grip-push-up",
+      "dips"
+    ]
+  },
+  {
+    "id": "overhead-tricep-extension",
+    "name": "Overhead tricep extension",
+    "kind": "weighted",
+    "equipment": "dumbbell",
+    "weightStepKg": 2.5,
+    "startWeightKg": 8,
+    "primaryMuscles": [
+      "triceps"
+    ],
+    "secondaryMuscles": [
+      "shoulders"
+    ],
+    "cues": [
+      "Hold one dumbbell with both hands overhead",
+      "Elbows point forward and stay close to the head",
+      "Lower the dumbbell behind your head until forearms touch biceps",
+      "Press back up to straight arms"
+    ],
+    "mistakes": [
+      "Elbows drifting out wide",
+      "Arching the lower back"
+    ],
+    "animation": {
+      "type": "frames",
+      "src": [
+        "anim/overhead-tricep-extension/0.jpg",
+        "anim/overhead-tricep-extension/1.jpg"
+      ]
+    },
+    "alternativeIds": [
+      "tricep-pushdown",
+      "skull-crusher",
+      "bench-dip"
+    ]
+  },
+  {
+    "id": "hanging-knee-raise",
+    "name": "Hanging knee raise",
+    "kind": "bodyweight",
+    "equipment": "bodyweight",
+    "weightStepKg": 0,
+    "primaryMuscles": [
+      "core"
+    ],
+    "secondaryMuscles": [
+      "hip flexors",
+      "forearms"
+    ],
+    "cues": [
+      "Hang from the bar with shoulders pulled down",
+      "Lift the knees toward your chest",
+      "Curl the hips up slightly at the top",
+      "Lower slowly without swinging"
+    ],
+    "mistakes": [
+      "Swinging the body to create momentum",
+      "Only lifting the legs without curling the hips"
+    ],
+    "animation": {
+      "type": "frames",
+      "src": [
+        "anim/hanging-knee-raise/0.jpg",
+        "anim/hanging-knee-raise/1.jpg"
+      ]
+    },
+    "alternativeIds": [
+      "reverse-crunch",
+      "lying-leg-raise",
+      "crunch"
+    ]
+  },
+  {
+    "id": "reverse-crunch",
+    "name": "Reverse crunch",
+    "kind": "bodyweight",
+    "equipment": "bodyweight",
+    "weightStepKg": 0,
+    "primaryMuscles": [
+      "core"
+    ],
+    "secondaryMuscles": [
+      "hip flexors"
+    ],
+    "cues": [
+      "Lie on your back, hands by your hips",
+      "Knees bent, lift the feet off the floor",
+      "Curl the hips up and knees toward the chest",
+      "Lower slowly without the feet touching the floor"
+    ],
+    "mistakes": [
+      "Using the hands to push the hips up",
+      "Rocking fast instead of curling"
+    ],
+    "animation": {
+      "type": "frames",
+      "src": [
+        "anim/reverse-crunch/0.jpg",
+        "anim/reverse-crunch/1.jpg"
+      ]
+    },
+    "alternativeIds": [
+      "hanging-knee-raise",
+      "lying-leg-raise",
+      "crunch"
+    ]
+  },
+  {
+    "id": "leg-curl",
+    "name": "Lying leg curl",
+    "kind": "weighted",
+    "equipment": "machine",
+    "weightStepKg": 5,
+    "startWeightKg": 20,
+    "primaryMuscles": [
+      "hamstrings"
+    ],
+    "secondaryMuscles": [
+      "calves"
+    ],
+    "cues": [
+      "Pad just above the heels, hips pressed into the bench",
+      "Curl the heels toward your glutes",
+      "Pause at the top for a second",
+      "Lower slowly to straight legs"
+    ],
+    "mistakes": [
+      "Lifting the hips off the bench",
+      "Letting the weight stack drop on the way down"
+    ],
+    "animation": {
+      "type": "frames",
+      "src": [
+        "anim/leg-curl/0.jpg",
+        "anim/leg-curl/1.jpg"
+      ]
+    },
+    "alternativeIds": [
+      "seated-leg-curl",
+      "swiss-ball-leg-curl",
+      "nordic-curl",
+      "romanian-deadlift"
+    ]
+  },
+  {
+    "id": "seated-leg-curl",
+    "name": "Seated leg curl",
+    "kind": "weighted",
+    "equipment": "machine",
+    "weightStepKg": 5,
+    "startWeightKg": 25,
+    "primaryMuscles": [
+      "hamstrings"
+    ],
+    "secondaryMuscles": [
+      "calves"
+    ],
+    "cues": [
+      "Thigh pad locked down, back against the seat",
+      "Curl the heels down and back as far as possible",
+      "Squeeze the hamstrings at the bottom",
+      "Return slowly to straight legs"
+    ],
+    "mistakes": [
+      "Lifting the hips to help the movement",
+      "Half reps that skip the stretch at the top"
+    ],
+    "animation": {
+      "type": "frames",
+      "src": [
+        "anim/seated-leg-curl/0.jpg",
+        "anim/seated-leg-curl/1.jpg"
+      ]
+    },
+    "alternativeIds": [
+      "leg-curl",
+      "swiss-ball-leg-curl",
+      "nordic-curl"
+    ]
+  },
+  {
+    "id": "standing-calf-raise",
+    "name": "Standing calf raise",
+    "kind": "weighted",
+    "equipment": "machine",
+    "weightStepKg": 5,
+    "startWeightKg": 30,
+    "primaryMuscles": [
+      "calves"
+    ],
+    "secondaryMuscles": [],
+    "cues": [
+      "Balls of the feet on the edge, heels hanging",
+      "Drop the heels for a full stretch",
+      "Rise as high as you can on your toes",
+      "Pause at the top, lower slowly"
+    ],
+    "mistakes": [
+      "Bouncing out of the bottom",
+      "Bending the knees to push the weight up"
+    ],
+    "animation": {
+      "type": "frames",
+      "src": [
+        "anim/standing-calf-raise/0.jpg",
+        "anim/standing-calf-raise/1.jpg"
+      ]
+    },
+    "alternativeIds": [
+      "seated-calf-raise",
+      "dumbbell-calf-raise"
+    ]
+  },
+  {
+    "id": "seated-calf-raise",
+    "name": "Seated calf raise",
+    "kind": "weighted",
+    "equipment": "machine",
+    "weightStepKg": 5,
+    "startWeightKg": 20,
+    "primaryMuscles": [
+      "calves"
+    ],
+    "secondaryMuscles": [],
+    "cues": [
+      "Pad on the lower thighs, balls of the feet on the platform",
+      "Lower the heels until you feel a deep stretch",
+      "Press up onto the toes as high as possible",
+      "Hold the top for one second"
+    ],
+    "mistakes": [
+      "Short, fast reps with no stretch",
+      "Lifting with the hands on the pad"
+    ],
+    "animation": {
+      "type": "frames",
+      "src": [
+        "anim/seated-calf-raise/0.jpg",
+        "anim/seated-calf-raise/1.jpg"
+      ]
+    },
+    "alternativeIds": [
+      "standing-calf-raise",
+      "dumbbell-calf-raise"
+    ]
+  },
+  {
+    "id": "incline-dumbbell-press",
+    "name": "Incline dumbbell press",
+    "kind": "weighted",
+    "equipment": "dumbbell",
+    "weightStepKg": 2.5,
+    "startWeightKg": 10,
+    "primaryMuscles": [
+      "upper chest"
+    ],
+    "secondaryMuscles": [
+      "shoulders",
+      "triceps"
+    ],
+    "cues": [
+      "Bench at about 30 degrees",
+      "Shoulder blades pinched, feet flat",
+      "Lower the dumbbells to the sides of the upper chest",
+      "Press up and slightly in toward each other"
+    ],
+    "mistakes": [
+      "Bench set too steep so it becomes a shoulder press",
+      "Elbows flared straight out"
+    ],
+    "animation": {
+      "type": "frames",
+      "src": [
+        "anim/incline-dumbbell-press/0.jpg",
+        "anim/incline-dumbbell-press/1.jpg"
+      ]
+    },
+    "alternativeIds": [
+      "decline-push-up",
+      "dumbbell-bench-press",
+      "machine-chest-press",
+      "push-up"
+    ]
+  },
+  {
+    "id": "push-up",
+    "name": "Push-up",
+    "kind": "bodyweight",
+    "equipment": "bodyweight",
+    "weightStepKg": 0,
+    "primaryMuscles": [
+      "chest"
+    ],
+    "secondaryMuscles": [
+      "shoulders",
+      "triceps",
+      "core"
+    ],
+    "cues": [
+      "Hands slightly wider than shoulders",
+      "Body in one straight line, squeeze glutes",
+      "Lower until the chest is a fist from the floor",
+      "Elbows at about 45 degrees from the body",
+      "Press back up to straight arms"
+    ],
+    "mistakes": [
+      "Hips sagging or piking",
+      "Head dropping toward the floor first"
+    ],
+    "animation": {
+      "type": "frames",
+      "src": [
+        "anim/push-up/0.jpg",
+        "anim/push-up/1.jpg"
+      ]
+    },
+    "alternativeIds": [
+      "incline-push-up",
+      "decline-push-up",
+      "dumbbell-bench-press",
+      "floor-press"
+    ]
+  },
+  {
+    "id": "bent-over-row",
+    "name": "Bent-over row",
+    "kind": "weighted",
+    "equipment": "barbell",
+    "weightStepKg": 2.5,
+    "startWeightKg": 20,
+    "primaryMuscles": [
+      "upper back"
+    ],
+    "secondaryMuscles": [
+      "lats",
+      "biceps",
+      "lower back"
+    ],
+    "cues": [
+      "Hinge at the hips until the torso is about 45 degrees",
+      "Back flat, knees soft, bar hangs below the chest",
+      "Row the bar to your lower ribs",
+      "Squeeze the shoulder blades, then lower under control"
+    ],
+    "mistakes": [
+      "Standing up with each rep to heave the bar",
+      "Rounding the lower back"
+    ],
+    "animation": {
+      "type": "frames",
+      "src": [
+        "anim/bent-over-row/0.jpg",
+        "anim/bent-over-row/1.jpg"
+      ]
+    },
+    "alternativeIds": [
+      "chest-supported-row",
+      "one-arm-dumbbell-row",
+      "seated-cable-row",
+      "inverted-row"
+    ]
+  },
+  {
+    "id": "face-pull",
+    "name": "Face pull",
+    "kind": "weighted",
+    "equipment": "cable",
+    "weightStepKg": 2.5,
+    "startWeightKg": 10,
+    "primaryMuscles": [
+      "rear shoulders"
+    ],
+    "secondaryMuscles": [
+      "upper back",
+      "rotator cuff"
+    ],
+    "cues": [
+      "Rope at face height, overhand grip",
+      "Pull the rope toward your forehead",
+      "Elbows high and wide, pull the rope apart",
+      "Pause, then return slowly"
+    ],
+    "mistakes": [
+      "Using too much weight and leaning back",
+      "Elbows dropping below the shoulders"
+    ],
+    "animation": {
+      "type": "frames",
+      "src": [
+        "anim/face-pull/0.jpg",
+        "anim/face-pull/1.jpg"
+      ]
+    },
+    "alternativeIds": [
+      "band-pull-apart",
+      "reverse-fly",
+      "rear-delt-raise"
+    ]
+  },
+  {
+    "id": "rear-delt-raise",
+    "name": "Rear delt raise",
+    "kind": "weighted",
+    "equipment": "dumbbell",
+    "weightStepKg": 2.5,
+    "startWeightKg": 4,
+    "primaryMuscles": [
+      "rear shoulders"
+    ],
+    "secondaryMuscles": [
+      "upper back"
+    ],
+    "cues": [
+      "Sit on the end of a bench and lean the chest to your thighs",
+      "Light dumbbells hanging under the shoulders",
+      "Raise out to the sides, slight elbow bend",
+      "Squeeze the back of the shoulders, lower slowly"
+    ],
+    "mistakes": [
+      "Raising the torso with each rep",
+      "Swinging the weights up"
+    ],
+    "animation": {
+      "type": "frames",
+      "src": [
+        "anim/rear-delt-raise/0.jpg",
+        "anim/rear-delt-raise/1.jpg"
+      ]
+    },
+    "alternativeIds": [
+      "reverse-fly",
+      "face-pull",
+      "band-pull-apart"
+    ]
+  },
+  {
+    "id": "hammer-curl",
+    "name": "Hammer curl",
+    "kind": "weighted",
+    "equipment": "dumbbell",
+    "weightStepKg": 2.5,
+    "startWeightKg": 6,
+    "primaryMuscles": [
+      "biceps"
+    ],
+    "secondaryMuscles": [
+      "forearms"
+    ],
+    "cues": [
+      "Palms facing each other, like holding a hammer",
+      "Elbows pinned at your sides",
+      "Curl up until the dumbbell is near the shoulder",
+      "Lower slowly to straight arms"
+    ],
+    "mistakes": [
+      "Swinging the elbows forward",
+      "Rushing the lowering phase"
+    ],
+    "animation": {
+      "type": "frames",
+      "src": [
+        "anim/hammer-curl/0.jpg",
+        "anim/hammer-curl/1.jpg"
+      ]
+    },
+    "alternativeIds": [
+      "dumbbell-curl",
+      "incline-curl",
+      "concentration-curl"
+    ]
+  },
+  {
+    "id": "hip-thrust",
+    "name": "Hip thrust",
+    "kind": "weighted",
+    "equipment": "barbell",
+    "weightStepKg": 5,
+    "startWeightKg": 20,
+    "primaryMuscles": [
+      "glutes"
+    ],
+    "secondaryMuscles": [
+      "hamstrings"
+    ],
+    "cues": [
+      "Upper back on a bench, bar across the hips",
+      "Feet flat, shins vertical at the top",
+      "Drive the hips up until the body is level",
+      "Chin tucked, squeeze the glutes hard at the top",
+      "Lower with control"
+    ],
+    "mistakes": [
+      "Overarching the lower back at the top",
+      "Pushing through the toes instead of the heels"
+    ],
+    "animation": {
+      "type": "frames",
+      "src": [
+        "anim/hip-thrust/0.jpg",
+        "anim/hip-thrust/1.jpg"
+      ]
+    },
+    "alternativeIds": [
+      "glute-bridge",
+      "single-leg-glute-bridge",
+      "romanian-deadlift"
+    ]
+  },
+  {
+    "id": "glute-bridge",
+    "name": "Glute bridge",
+    "kind": "bodyweight",
+    "equipment": "bodyweight",
+    "weightStepKg": 0,
+    "primaryMuscles": [
+      "glutes"
+    ],
+    "secondaryMuscles": [
+      "hamstrings",
+      "core"
+    ],
+    "cues": [
+      "Lie on your back, knees bent, feet flat",
+      "Push through the heels to lift the hips",
+      "Squeeze the glutes at the top for one second",
+      "Lower slowly without resting on the floor"
+    ],
+    "mistakes": [
+      "Arching the lower back instead of using the glutes",
+      "Feet too far from the hips"
+    ],
+    "animation": {
+      "type": "frames",
+      "src": [
+        "anim/glute-bridge/0.jpg",
+        "anim/glute-bridge/1.jpg"
+      ]
+    },
+    "alternativeIds": [
+      "single-leg-glute-bridge",
+      "hip-thrust"
+    ]
+  },
+  {
+    "id": "leg-extension",
+    "name": "Leg extension",
+    "kind": "weighted",
+    "equipment": "machine",
+    "weightStepKg": 5,
+    "startWeightKg": 20,
+    "primaryMuscles": [
+      "quads"
+    ],
+    "secondaryMuscles": [],
+    "cues": [
+      "Pad on the front of the ankles, knees at the pivot",
+      "Extend until the legs are straight",
+      "Squeeze the quads at the top",
+      "Lower slowly, do not let the stack slam"
+    ],
+    "mistakes": [
+      "Kicking the weight up fast",
+      "Lifting the hips off the seat"
+    ],
+    "animation": {
+      "type": "frames",
+      "src": [
+        "anim/leg-extension/0.jpg",
+        "anim/leg-extension/1.jpg"
+      ]
+    },
+    "alternativeIds": [
+      "split-squat",
+      "step-up",
+      "bodyweight-squat",
+      "walking-lunge"
+    ]
+  },
+  {
+    "id": "bodyweight-squat",
+    "name": "Bodyweight squat",
+    "kind": "bodyweight",
+    "equipment": "bodyweight",
+    "weightStepKg": 0,
+    "primaryMuscles": [
+      "quads"
+    ],
+    "secondaryMuscles": [
+      "glutes",
+      "hamstrings"
+    ],
+    "cues": [
+      "Feet shoulder-width, arms out in front",
+      "Sit the hips down and back",
+      "Thighs at least parallel to the floor",
+      "Stand tall and squeeze the glutes"
+    ],
+    "mistakes": [
+      "Knees caving in",
+      "Heels lifting off the floor"
+    ],
+    "animation": {
+      "type": "frames",
+      "src": [
+        "anim/bodyweight-squat/0.jpg",
+        "anim/bodyweight-squat/1.jpg"
+      ]
+    },
+    "alternativeIds": [
+      "goblet-squat",
+      "walking-lunge",
+      "split-squat"
+    ]
+  },
+  {
+    "id": "pull-up",
+    "name": "Pull-up",
+    "kind": "bodyweight",
+    "equipment": "bodyweight",
+    "weightStepKg": 0,
+    "primaryMuscles": [
+      "lats"
+    ],
+    "secondaryMuscles": [
+      "biceps",
+      "upper back"
+    ],
+    "cues": [
+      "Overhand grip just wider than shoulders",
+      "Start from a dead hang, shoulders pulled down",
+      "Drive elbows down toward your hips",
+      "Chin over the bar, then lower slowly to a full hang"
+    ],
+    "mistakes": [
+      "Kipping or swinging the legs",
+      "Half reps that never reach a full hang"
+    ],
+    "alternativeIds": [
+      "lat-pulldown",
+      "chin-up",
+      "inverted-row"
+    ],
+    "animation": {
+      "type": "frames",
+      "src": [
+        "anim/pull-up/0.jpg",
+        "anim/pull-up/1.jpg"
+      ]
+    }
+  },
+  {
+    "id": "inverted-row",
+    "name": "Inverted row",
+    "kind": "bodyweight",
+    "equipment": "bodyweight",
+    "weightStepKg": 0,
+    "primaryMuscles": [
+      "upper back"
+    ],
+    "secondaryMuscles": [
+      "lats",
+      "biceps",
+      "core"
+    ],
+    "cues": [
+      "Bar or Smith bar at hip height, hang underneath",
+      "Body straight like a plank, heels on the floor",
+      "Pull your chest to the bar, squeeze shoulder blades",
+      "Lower with control, walk feet closer to make it harder"
+    ],
+    "mistakes": [
+      "Hips sagging toward the floor",
+      "Pulling with the arms only, shoulders shrugged"
+    ],
+    "alternativeIds": [
+      "seated-cable-row",
+      "one-arm-dumbbell-row"
+    ],
+    "animation": {
+      "type": "frames",
+      "src": [
+        "anim/inverted-row/0.jpg",
+        "anim/inverted-row/1.jpg"
+      ]
+    }
+  },
+  {
+    "id": "dumbbell-pullover",
+    "name": "Dumbbell pullover",
+    "kind": "weighted",
+    "equipment": "dumbbell",
+    "weightStepKg": 2.5,
+    "startWeightKg": 10,
+    "primaryMuscles": [
+      "lats"
+    ],
+    "secondaryMuscles": [
+      "chest",
+      "triceps"
+    ],
+    "cues": [
+      "Lie across a bench, one dumbbell held in both hands over the chest",
+      "Slight bend in the elbows, keep it the whole set",
+      "Lower the dumbbell behind your head until you feel a lat stretch",
+      "Pull it back over the chest with the lats, not the arms"
+    ],
+    "mistakes": [
+      "Bending the elbows and turning it into a triceps extension",
+      "Letting the lower back arch hard"
+    ],
+    "alternativeIds": [
+      "lat-pulldown",
+      "straight-arm-pulldown"
+    ],
+    "animation": {
+      "type": "frames",
+      "src": [
+        "anim/dumbbell-pullover/0.jpg",
+        "anim/dumbbell-pullover/1.jpg"
+      ]
+    }
+  },
+  {
+    "id": "straight-arm-pulldown",
+    "name": "Straight-arm pulldown",
+    "kind": "weighted",
+    "equipment": "cable",
+    "weightStepKg": 2.5,
+    "startWeightKg": 15,
+    "primaryMuscles": [
+      "lats"
+    ],
+    "secondaryMuscles": [
+      "triceps",
+      "core"
+    ],
+    "cues": [
+      "High cable, bar or rope, step back and hinge slightly",
+      "Arms nearly straight the whole time",
+      "Sweep the bar down to your thighs",
+      "Let it rise slowly until you feel the lats stretch"
+    ],
+    "mistakes": [
+      "Bending the elbows and pressing with the triceps",
+      "Rounding the back to push the weight"
+    ],
+    "alternativeIds": [
+      "lat-pulldown",
+      "dumbbell-pullover"
+    ],
+    "animation": {
+      "type": "frames",
+      "src": [
+        "anim/straight-arm-pulldown/0.jpg",
+        "anim/straight-arm-pulldown/1.jpg"
+      ]
+    }
+  },
+  {
+    "id": "chest-supported-row",
+    "name": "Chest-supported dumbbell row",
+    "kind": "weighted",
+    "equipment": "dumbbell",
+    "weightStepKg": 2.5,
+    "startWeightKg": 10,
+    "primaryMuscles": [
+      "upper back"
+    ],
+    "secondaryMuscles": [
+      "lats",
+      "biceps",
+      "rear shoulders"
+    ],
+    "cues": [
+      "Lie chest-down on an incline bench",
+      "Dumbbells hang straight down",
+      "Row the elbows up and back, squeeze the shoulder blades",
+      "Lower to a full stretch every rep"
+    ],
+    "mistakes": [
+      "Lifting the chest off the bench",
+      "Flaring the elbows straight out"
+    ],
+    "alternativeIds": [
+      "seated-cable-row",
+      "one-arm-dumbbell-row",
+      "bent-over-row"
+    ],
+    "animation": {
+      "type": "frames",
+      "src": [
+        "anim/chest-supported-row/0.jpg",
+        "anim/chest-supported-row/1.jpg"
+      ]
+    }
+  },
+  {
+    "id": "split-squat",
+    "name": "Bulgarian split squat",
+    "kind": "weighted",
+    "equipment": "dumbbell",
+    "weightStepKg": 5,
+    "startWeightKg": 0,
+    "primaryMuscles": [
+      "quads"
+    ],
+    "secondaryMuscles": [
+      "glutes",
+      "hamstrings"
+    ],
+    "cues": [
+      "Rear foot on a bench, front foot a long step forward",
+      "Dumbbells at your sides, chest up",
+      "Lower straight down until the front thigh is parallel",
+      "Push through the front heel, count reps per leg"
+    ],
+    "mistakes": [
+      "Front foot too close so the knee shoots forward",
+      "Leaning the torso far forward"
+    ],
+    "alternativeIds": [
+      "leg-press",
+      "dumbbell-lunge",
+      "leg-extension"
+    ],
+    "animation": {
+      "type": "frames",
+      "src": [
+        "anim/split-squat/0.jpg",
+        "anim/split-squat/1.jpg"
+      ]
+    }
+  },
+  {
+    "id": "step-up",
+    "name": "Dumbbell step-up",
+    "kind": "weighted",
+    "equipment": "dumbbell",
+    "weightStepKg": 5,
+    "startWeightKg": 0,
+    "primaryMuscles": [
+      "quads"
+    ],
+    "secondaryMuscles": [
+      "glutes",
+      "hamstrings"
+    ],
+    "cues": [
+      "Box or bench at knee height",
+      "Whole foot on the box, drive through the heel",
+      "Stand tall at the top without pushing off the back foot",
+      "Lower slowly, alternate legs"
+    ],
+    "mistakes": [
+      "Bouncing off the back leg",
+      "Box too high so the back rounds"
+    ],
+    "alternativeIds": [
+      "leg-press",
+      "dumbbell-lunge",
+      "leg-extension"
+    ],
+    "animation": {
+      "type": "frames",
+      "src": [
+        "anim/step-up/0.jpg",
+        "anim/step-up/1.jpg"
+      ]
+    }
+  },
+  {
+    "id": "walking-lunge",
+    "name": "Walking lunge",
+    "kind": "bodyweight",
+    "equipment": "bodyweight",
+    "weightStepKg": 0,
+    "primaryMuscles": [
+      "quads"
+    ],
+    "secondaryMuscles": [
+      "glutes",
+      "hamstrings"
+    ],
+    "cues": [
+      "Step forward and lower the back knee toward the floor",
+      "Front shin vertical, torso upright",
+      "Push through the front foot and step into the next lunge",
+      "Count reps per leg"
+    ],
+    "mistakes": [
+      "Short steps that push the knee past the toes",
+      "Wobbling: keep the feet hip-width apart"
+    ],
+    "alternativeIds": [
+      "dumbbell-lunge",
+      "split-squat"
+    ],
+    "animation": {
+      "type": "frames",
+      "src": [
+        "anim/walking-lunge/0.jpg",
+        "anim/walking-lunge/1.jpg"
+      ]
+    }
+  },
+  {
+    "id": "dumbbell-squat",
+    "name": "Dumbbell squat",
+    "kind": "weighted",
+    "equipment": "dumbbell",
+    "weightStepKg": 5,
+    "startWeightKg": 10,
+    "primaryMuscles": [
+      "quads"
+    ],
+    "secondaryMuscles": [
+      "glutes",
+      "hamstrings",
+      "core"
+    ],
+    "cues": [
+      "Dumbbells at your sides, feet shoulder-width",
+      "Sit down between the knees, chest up",
+      "Thighs at least parallel",
+      "Drive the floor away to stand"
+    ],
+    "mistakes": [
+      "Rounding the upper back as the dumbbells pull forward",
+      "Knees caving inward"
+    ],
+    "alternativeIds": [
+      "squat",
+      "goblet-squat"
+    ],
+    "animation": {
+      "type": "frames",
+      "src": [
+        "anim/dumbbell-squat/0.jpg",
+        "anim/dumbbell-squat/1.jpg"
+      ]
+    }
+  },
+  {
+    "id": "floor-press",
+    "name": "Dumbbell floor press",
+    "kind": "weighted",
+    "equipment": "dumbbell",
+    "weightStepKg": 2.5,
+    "startWeightKg": 10,
+    "primaryMuscles": [
+      "chest"
+    ],
+    "secondaryMuscles": [
+      "triceps",
+      "shoulders"
+    ],
+    "cues": [
+      "Lie on the floor, knees bent, dumbbells over the chest",
+      "Lower until the upper arms touch the floor",
+      "Pause for a second on the floor",
+      "Press up and slightly together"
+    ],
+    "mistakes": [
+      "Bouncing the elbows off the floor",
+      "Flaring the elbows wide"
+    ],
+    "alternativeIds": [
+      "bench-press",
+      "dumbbell-bench-press",
+      "push-up"
+    ],
+    "animation": {
+      "type": "frames",
+      "src": [
+        "anim/floor-press/0.jpg",
+        "anim/floor-press/1.jpg"
+      ]
+    }
+  },
+  {
+    "id": "incline-push-up",
+    "name": "Incline push-up",
+    "kind": "bodyweight",
+    "equipment": "bodyweight",
+    "weightStepKg": 0,
+    "primaryMuscles": [
+      "chest"
+    ],
+    "secondaryMuscles": [
+      "shoulders",
+      "triceps"
+    ],
+    "cues": [
+      "Hands on a bench or box, body in a straight line",
+      "Lower the chest to the edge, elbows at 45 degrees",
+      "Press back to straight arms",
+      "Use a lower surface as you get stronger"
+    ],
+    "mistakes": [
+      "Hips sagging",
+      "Hands too wide"
+    ],
+    "alternativeIds": [
+      "push-up",
+      "dumbbell-bench-press"
+    ],
+    "animation": {
+      "type": "frames",
+      "src": [
+        "anim/incline-push-up/0.jpg",
+        "anim/incline-push-up/1.jpg"
+      ]
+    }
+  },
+  {
+    "id": "decline-push-up",
+    "name": "Decline push-up",
+    "kind": "bodyweight",
+    "equipment": "bodyweight",
+    "weightStepKg": 0,
+    "primaryMuscles": [
+      "upper chest"
+    ],
+    "secondaryMuscles": [
+      "shoulders",
+      "triceps",
+      "core"
+    ],
+    "cues": [
+      "Feet on a bench, hands on the floor slightly wider than shoulders",
+      "Squeeze glutes, body in one line",
+      "Lower the chest between the hands",
+      "Press up to straight arms"
+    ],
+    "mistakes": [
+      "Head dropping first",
+      "Hips piking in the air"
+    ],
+    "alternativeIds": [
+      "incline-dumbbell-press",
+      "push-up"
+    ],
+    "animation": {
+      "type": "frames",
+      "src": [
+        "anim/decline-push-up/0.jpg",
+        "anim/decline-push-up/1.jpg"
+      ]
+    }
+  },
+  {
+    "id": "arnold-press",
+    "name": "Arnold press",
+    "kind": "weighted",
+    "equipment": "dumbbell",
+    "weightStepKg": 2.5,
+    "startWeightKg": 6,
+    "primaryMuscles": [
+      "shoulders"
+    ],
+    "secondaryMuscles": [
+      "triceps"
+    ],
+    "cues": [
+      "Seated, dumbbells at shoulder height with palms facing you",
+      "Press up while rotating the palms to face forward",
+      "Finish with arms straight overhead",
+      "Reverse the rotation on the way down"
+    ],
+    "mistakes": [
+      "Arching the lower back",
+      "Rushing the rotation"
+    ],
+    "alternativeIds": [
+      "overhead-press",
+      "dumbbell-shoulder-press"
+    ],
+    "animation": {
+      "type": "frames",
+      "src": [
+        "anim/arnold-press/0.jpg",
+        "anim/arnold-press/1.jpg"
+      ]
+    }
+  },
+  {
+    "id": "band-lateral-raise",
+    "name": "Band lateral raise",
+    "kind": "bodyweight",
+    "equipment": "band",
+    "weightStepKg": 0,
+    "primaryMuscles": [
+      "shoulders"
+    ],
+    "secondaryMuscles": [
+      "traps"
+    ],
+    "cues": [
+      "Stand on the middle of the band, handles at your sides",
+      "Raise the arms out to shoulder height",
+      "Slight bend in the elbows, lead with the elbows",
+      "Lower slowly against the band"
+    ],
+    "mistakes": [
+      "Shrugging the traps",
+      "Swinging the torso"
+    ],
+    "alternativeIds": [
+      "lateral-raise",
+      "cable-lateral-raise"
+    ],
+    "animation": {
+      "type": "frames",
+      "src": [
+        "anim/band-lateral-raise/0.jpg",
+        "anim/band-lateral-raise/1.jpg"
+      ]
+    }
+  },
+  {
+    "id": "band-pull-apart",
+    "name": "Band pull-apart",
+    "kind": "bodyweight",
+    "equipment": "band",
+    "weightStepKg": 0,
+    "primaryMuscles": [
+      "rear shoulders"
+    ],
+    "secondaryMuscles": [
+      "upper back"
+    ],
+    "cues": [
+      "Hold a band at shoulder height, arms straight",
+      "Pull the hands apart until the band touches your chest",
+      "Squeeze the shoulder blades together",
+      "Return slowly under control"
+    ],
+    "mistakes": [
+      "Shrugging the shoulders up",
+      "Bending the elbows to cheat the band"
+    ],
+    "alternativeIds": [
+      "face-pull",
+      "rear-delt-raise",
+      "reverse-fly"
+    ],
+    "animation": {
+      "type": "frames",
+      "src": [
+        "anim/band-pull-apart/0.jpg",
+        "anim/band-pull-apart/1.jpg"
+      ]
+    }
+  },
+  {
+    "id": "reverse-fly",
+    "name": "Dumbbell reverse fly",
+    "kind": "weighted",
+    "equipment": "dumbbell",
+    "weightStepKg": 2.5,
+    "startWeightKg": 4,
+    "primaryMuscles": [
+      "rear shoulders"
+    ],
+    "secondaryMuscles": [
+      "upper back"
+    ],
+    "cues": [
+      "Hinge forward with a flat back, dumbbells hanging",
+      "Raise the arms out to the sides, slight elbow bend",
+      "Squeeze the back of the shoulders at the top",
+      "Lower slowly"
+    ],
+    "mistakes": [
+      "Standing up with every rep",
+      "Using momentum"
+    ],
+    "alternativeIds": [
+      "face-pull",
+      "rear-delt-raise",
+      "band-pull-apart"
+    ],
+    "animation": {
+      "type": "frames",
+      "src": [
+        "anim/reverse-fly/0.jpg",
+        "anim/reverse-fly/1.jpg"
+      ]
+    }
+  },
+  {
+    "id": "bench-dip",
+    "name": "Bench dip",
+    "kind": "bodyweight",
+    "equipment": "bodyweight",
+    "weightStepKg": 0,
+    "primaryMuscles": [
+      "triceps"
+    ],
+    "secondaryMuscles": [
+      "chest",
+      "shoulders"
+    ],
+    "cues": [
+      "Hands on a bench behind you, legs out in front",
+      "Lower until the upper arms are parallel to the floor",
+      "Keep the elbows pointing back, not out",
+      "Press up to straight arms"
+    ],
+    "mistakes": [
+      "Going too deep and straining the shoulders",
+      "Drifting the hips away from the bench"
+    ],
+    "alternativeIds": [
+      "tricep-pushdown",
+      "overhead-tricep-extension",
+      "close-grip-push-up"
+    ],
+    "animation": {
+      "type": "frames",
+      "src": [
+        "anim/bench-dip/0.jpg",
+        "anim/bench-dip/1.jpg"
+      ]
+    }
+  },
+  {
+    "id": "close-grip-push-up",
+    "name": "Close-grip push-up",
+    "kind": "bodyweight",
+    "equipment": "bodyweight",
+    "weightStepKg": 0,
+    "primaryMuscles": [
+      "triceps"
+    ],
+    "secondaryMuscles": [
+      "chest",
+      "shoulders"
+    ],
+    "cues": [
+      "Hands directly under the shoulders",
+      "Elbows stay tucked to the ribs",
+      "Lower the chest between the hands",
+      "Press back up, squeeze the triceps"
+    ],
+    "mistakes": [
+      "Elbows flaring out",
+      "Hips sagging"
+    ],
+    "alternativeIds": [
+      "tricep-pushdown",
+      "bench-dip"
+    ],
+    "animation": {
+      "type": "frames",
+      "src": [
+        "anim/close-grip-push-up/0.jpg",
+        "anim/close-grip-push-up/1.jpg"
+      ]
+    }
+  },
+  {
+    "id": "skull-crusher",
+    "name": "Dumbbell skull crusher",
+    "kind": "weighted",
+    "equipment": "dumbbell",
+    "weightStepKg": 2.5,
+    "startWeightKg": 6,
+    "primaryMuscles": [
+      "triceps"
+    ],
+    "secondaryMuscles": [],
+    "cues": [
+      "Lie on a bench, dumbbells over the chest with palms facing each other",
+      "Bend only the elbows, lower the weights beside the ears",
+      "Upper arms stay still",
+      "Extend back to straight arms"
+    ],
+    "mistakes": [
+      "Elbows drifting outward",
+      "Moving the shoulders instead of the elbows"
+    ],
+    "alternativeIds": [
+      "tricep-pushdown",
+      "overhead-tricep-extension"
+    ],
+    "animation": {
+      "type": "frames",
+      "src": [
+        "anim/skull-crusher/0.jpg",
+        "anim/skull-crusher/1.jpg"
+      ]
+    }
+  },
+  {
+    "id": "incline-curl",
+    "name": "Incline dumbbell curl",
+    "kind": "weighted",
+    "equipment": "dumbbell",
+    "weightStepKg": 2.5,
+    "startWeightKg": 6,
+    "primaryMuscles": [
+      "biceps"
+    ],
+    "secondaryMuscles": [
+      "forearms"
+    ],
+    "cues": [
+      "Lie back on an incline bench, arms hanging straight down",
+      "Curl without moving the upper arms",
+      "Squeeze at the top",
+      "Lower all the way to a full stretch"
+    ],
+    "mistakes": [
+      "Elbows swinging forward",
+      "Shortening the range at the bottom"
+    ],
+    "alternativeIds": [
+      "bicep-curl",
+      "dumbbell-curl",
+      "hammer-curl"
+    ],
+    "animation": {
+      "type": "frames",
+      "src": [
+        "anim/incline-curl/0.jpg",
+        "anim/incline-curl/1.jpg"
+      ]
+    }
+  },
+  {
+    "id": "concentration-curl",
+    "name": "Concentration curl",
+    "kind": "weighted",
+    "equipment": "dumbbell",
+    "weightStepKg": 2.5,
+    "startWeightKg": 6,
+    "primaryMuscles": [
+      "biceps"
+    ],
+    "secondaryMuscles": [
+      "forearms"
+    ],
+    "cues": [
+      "Sit, elbow braced against the inside of the thigh",
+      "Curl the dumbbell to the shoulder",
+      "Pause and squeeze",
+      "Lower slowly to a straight arm"
+    ],
+    "mistakes": [
+      "Lifting the elbow off the thigh",
+      "Leaning back to swing the weight"
+    ],
+    "alternativeIds": [
+      "bicep-curl",
+      "dumbbell-curl"
+    ],
+    "animation": {
+      "type": "frames",
+      "src": [
+        "anim/concentration-curl/0.jpg",
+        "anim/concentration-curl/1.jpg"
+      ]
+    }
+  },
+  {
+    "id": "ez-bar-curl",
+    "name": "EZ-bar curl",
+    "kind": "weighted",
+    "equipment": "barbell",
+    "weightStepKg": 2.5,
+    "startWeightKg": 10,
+    "primaryMuscles": [
+      "biceps"
+    ],
+    "secondaryMuscles": [
+      "forearms"
+    ],
+    "cues": [
+      "Grip the angled parts of the bar",
+      "Elbows pinned to your sides",
+      "Curl to shoulder height",
+      "Lower under control to straight arms"
+    ],
+    "mistakes": [
+      "Swinging the hips",
+      "Elbows drifting forward"
+    ],
+    "alternativeIds": [
+      "bicep-curl",
+      "dumbbell-curl"
+    ],
+    "animation": {
+      "type": "frames",
+      "src": [
+        "anim/ez-bar-curl/0.jpg",
+        "anim/ez-bar-curl/1.jpg"
+      ]
+    }
+  },
+  {
+    "id": "swiss-ball-leg-curl",
+    "name": "Swiss ball leg curl",
+    "kind": "bodyweight",
+    "equipment": "bodyweight",
+    "weightStepKg": 0,
+    "primaryMuscles": [
+      "hamstrings"
+    ],
+    "secondaryMuscles": [
+      "glutes",
+      "core"
+    ],
+    "cues": [
+      "Lie on your back, heels on a stability ball",
+      "Lift the hips so the body is straight",
+      "Curl the ball toward your glutes with the heels",
+      "Roll it back out slowly, hips stay up"
+    ],
+    "mistakes": [
+      "Hips dropping during the curl",
+      "Rushing the return"
+    ],
+    "alternativeIds": [
+      "leg-curl",
+      "seated-leg-curl",
+      "nordic-curl"
+    ],
+    "animation": {
+      "type": "frames",
+      "src": [
+        "anim/swiss-ball-leg-curl/0.jpg",
+        "anim/swiss-ball-leg-curl/1.jpg"
+      ]
+    }
+  },
+  {
+    "id": "nordic-curl",
+    "name": "Nordic curl",
+    "kind": "bodyweight",
+    "equipment": "bodyweight",
+    "weightStepKg": 0,
+    "primaryMuscles": [
+      "hamstrings"
+    ],
+    "secondaryMuscles": [
+      "glutes",
+      "calves"
+    ],
+    "cues": [
+      "Kneel with the heels anchored under a bar or couch",
+      "Keep hips extended, body straight from knees to head",
+      "Lower forward as slowly as you can",
+      "Catch yourself with the hands and push back up"
+    ],
+    "mistakes": [
+      "Bending at the hips instead of lowering the whole body",
+      "Dropping fast instead of resisting"
+    ],
+    "alternativeIds": [
+      "leg-curl",
+      "romanian-deadlift",
+      "swiss-ball-leg-curl"
+    ],
+    "animation": {
+      "type": "frames",
+      "src": [
+        "anim/nordic-curl/0.jpg",
+        "anim/nordic-curl/1.jpg"
+      ]
+    }
+  },
+  {
+    "id": "single-leg-glute-bridge",
+    "name": "Single-leg glute bridge",
+    "kind": "bodyweight",
+    "equipment": "bodyweight",
+    "weightStepKg": 0,
+    "primaryMuscles": [
+      "glutes"
+    ],
+    "secondaryMuscles": [
+      "hamstrings",
+      "core"
+    ],
+    "cues": [
+      "Lie on your back, one foot flat, other leg straight",
+      "Drive through the heel to lift the hips",
+      "Squeeze the glute hard at the top",
+      "Lower slowly, count reps per leg"
+    ],
+    "mistakes": [
+      "Hips tilting to one side",
+      "Arching the lower back"
+    ],
+    "alternativeIds": [
+      "hip-thrust",
+      "glute-bridge"
+    ],
+    "animation": {
+      "type": "frames",
+      "src": [
+        "anim/single-leg-glute-bridge/0.jpg",
+        "anim/single-leg-glute-bridge/1.jpg"
+      ]
+    }
+  },
+  {
+    "id": "back-extension",
+    "name": "Back extension",
+    "kind": "bodyweight",
+    "equipment": "bodyweight",
+    "weightStepKg": 0,
+    "primaryMuscles": [
+      "lower back"
+    ],
+    "secondaryMuscles": [
+      "glutes",
+      "hamstrings"
+    ],
+    "cues": [
+      "Hips on the pad, feet locked in",
+      "Lower the torso with a flat back",
+      "Raise until the body is straight, not beyond",
+      "Squeeze the glutes at the top"
+    ],
+    "mistakes": [
+      "Hyperextending past straight",
+      "Swinging up with momentum"
+    ],
+    "alternativeIds": [
+      "romanian-deadlift",
+      "glute-bridge"
+    ],
+    "animation": {
+      "type": "frames",
+      "src": [
+        "anim/back-extension/0.jpg",
+        "anim/back-extension/1.jpg"
+      ]
+    }
+  },
+  {
+    "id": "dumbbell-calf-raise",
+    "name": "Dumbbell calf raise",
+    "kind": "weighted",
+    "equipment": "dumbbell",
+    "weightStepKg": 5,
+    "startWeightKg": 10,
+    "primaryMuscles": [
+      "calves"
+    ],
+    "secondaryMuscles": [],
+    "cues": [
+      "Balls of the feet on a step, dumbbells at your sides",
+      "Drop the heels for a full stretch",
+      "Rise as high as possible on the toes",
+      "Pause at the top, lower slowly"
+    ],
+    "mistakes": [
+      "Bouncing out of the bottom",
+      "Bending the knees"
+    ],
+    "alternativeIds": [
+      "standing-calf-raise",
+      "seated-calf-raise"
+    ],
+    "animation": {
+      "type": "frames",
+      "src": [
+        "anim/dumbbell-calf-raise/0.jpg",
+        "anim/dumbbell-calf-raise/1.jpg"
+      ]
+    }
+  },
+  {
+    "id": "side-plank",
+    "name": "Side plank",
+    "kind": "timed",
+    "equipment": "bodyweight",
+    "weightStepKg": 0,
+    "primaryMuscles": [
+      "core"
+    ],
+    "secondaryMuscles": [
+      "glutes",
+      "shoulders"
+    ],
+    "cues": [
+      "Elbow under the shoulder, feet stacked",
+      "Lift the hips so the body is one straight line",
+      "Push the floor away with the forearm",
+      "Hold, then switch sides"
+    ],
+    "mistakes": [
+      "Hips sagging toward the floor",
+      "Rolling the chest toward the floor"
+    ],
+    "alternativeIds": [
+      "plank",
+      "dead-bug"
+    ],
+    "animation": {
+      "type": "frames",
+      "src": [
+        "anim/side-plank/0.jpg",
+        "anim/side-plank/1.jpg"
+      ]
+    }
+  },
+  {
+    "id": "lying-leg-raise",
+    "name": "Lying leg raise",
+    "kind": "bodyweight",
+    "equipment": "bodyweight",
+    "weightStepKg": 0,
+    "primaryMuscles": [
+      "core"
+    ],
+    "secondaryMuscles": [
+      "hip flexors"
+    ],
+    "cues": [
+      "Lie on your back, hands under the hips",
+      "Press the lower back into the floor",
+      "Raise straight legs to vertical",
+      "Lower slowly without touching the floor"
+    ],
+    "mistakes": [
+      "Lower back arching off the floor",
+      "Swinging the legs up fast"
+    ],
+    "alternativeIds": [
+      "hanging-knee-raise",
+      "reverse-crunch"
+    ],
+    "animation": {
+      "type": "frames",
+      "src": [
+        "anim/lying-leg-raise/0.jpg",
+        "anim/lying-leg-raise/1.jpg"
+      ]
+    }
+  },
+  {
+    "id": "crunch",
+    "name": "Crunch",
+    "kind": "bodyweight",
+    "equipment": "bodyweight",
+    "weightStepKg": 0,
+    "primaryMuscles": [
+      "core"
+    ],
+    "secondaryMuscles": [],
+    "cues": [
+      "Knees bent, feet flat, hands by the ears",
+      "Curl the ribs toward the hips",
+      "Pause at the top and squeeze",
+      "Lower slowly, keep tension"
+    ],
+    "mistakes": [
+      "Pulling on the neck",
+      "Sitting all the way up"
+    ],
+    "alternativeIds": [
+      "hanging-knee-raise",
+      "reverse-crunch"
+    ],
+    "animation": {
+      "type": "frames",
+      "src": [
+        "anim/crunch/0.jpg",
+        "anim/crunch/1.jpg"
+      ]
+    }
+  },
+  {
+    "id": "machine-chest-press",
+    "name": "Machine chest press",
+    "kind": "weighted",
+    "equipment": "machine",
+    "weightStepKg": 2.5,
+    "startWeightKg": 20,
+    "primaryMuscles": [
+      "chest"
+    ],
+    "secondaryMuscles": [
+      "shoulders",
+      "triceps"
+    ],
+    "cues": [
+      "Seat height so the handles are at mid-chest",
+      "Shoulder blades back against the pad",
+      "Press until the arms are nearly straight",
+      "Return slowly to a chest stretch"
+    ],
+    "mistakes": [
+      "Locking the elbows hard",
+      "Shoulders rolling forward at the end"
+    ],
+    "alternativeIds": [
+      "bench-press",
+      "dumbbell-bench-press"
+    ],
+    "animation": {
+      "type": "frames",
+      "src": [
+        "anim/machine-chest-press/0.jpg",
+        "anim/machine-chest-press/1.jpg"
+      ]
+    }
+  },
+  {
+    "id": "machine-shoulder-press",
+    "name": "Machine shoulder press",
+    "kind": "weighted",
+    "equipment": "machine",
+    "weightStepKg": 2.5,
+    "startWeightKg": 15,
+    "primaryMuscles": [
+      "shoulders"
+    ],
+    "secondaryMuscles": [
+      "triceps"
+    ],
+    "cues": [
+      "Handles at shoulder height, back flat on the pad",
+      "Press up until the arms are nearly straight",
+      "Lower until the hands are at ear level",
+      "Keep the core braced"
+    ],
+    "mistakes": [
+      "Arching off the backrest",
+      "Shrugging the shoulders"
+    ],
+    "alternativeIds": [
+      "overhead-press",
+      "dumbbell-shoulder-press"
+    ],
+    "animation": {
+      "type": "frames",
+      "src": [
+        "anim/machine-shoulder-press/0.jpg",
+        "anim/machine-shoulder-press/1.jpg"
+      ]
+    }
+  },
+  {
+    "id": "hack-squat",
+    "name": "Hack squat",
+    "kind": "weighted",
+    "equipment": "machine",
+    "weightStepKg": 5,
+    "startWeightKg": 40,
+    "primaryMuscles": [
+      "quads"
+    ],
+    "secondaryMuscles": [
+      "glutes",
+      "hamstrings"
+    ],
+    "cues": [
+      "Shoulders under the pads, feet shoulder-width on the platform",
+      "Lower until the thighs are parallel",
+      "Keep the lower back on the pad",
+      "Push through the whole foot"
+    ],
+    "mistakes": [
+      "Locking the knees at the top",
+      "Heels lifting off the platform"
+    ],
+    "alternativeIds": [
+      "leg-press",
+      "squat"
+    ],
+    "animation": {
+      "type": "frames",
+      "src": [
+        "anim/hack-squat/0.jpg",
+        "anim/hack-squat/1.jpg"
+      ]
+    }
+  },
+  {
+    "id": "smith-squat",
+    "name": "Smith machine squat",
+    "kind": "weighted",
+    "equipment": "machine",
+    "weightStepKg": 5,
+    "startWeightKg": 20,
+    "primaryMuscles": [
+      "quads"
+    ],
+    "secondaryMuscles": [
+      "glutes",
+      "hamstrings"
+    ],
+    "cues": [
+      "Bar on the upper back, feet slightly in front of the bar",
+      "Unhook and lower until the thighs are parallel",
+      "Keep the chest up",
+      "Drive up through the heels"
+    ],
+    "mistakes": [
+      "Feet directly under the bar so the knees travel far forward",
+      "Rounding the back"
+    ],
+    "alternativeIds": [
+      "squat",
+      "leg-press"
+    ],
+    "animation": {
+      "type": "frames",
+      "src": [
+        "anim/smith-squat/0.jpg",
+        "anim/smith-squat/1.jpg"
+      ]
+    }
+  },
+  {
+    "id": "trap-bar-deadlift",
+    "name": "Trap bar deadlift",
+    "kind": "weighted",
+    "equipment": "barbell",
+    "weightStepKg": 5,
+    "startWeightKg": 40,
+    "primaryMuscles": [
+      "quads"
+    ],
+    "secondaryMuscles": [
+      "glutes",
+      "hamstrings",
+      "lower back"
+    ],
+    "cues": [
+      "Stand in the middle of the bar, feet hip-width",
+      "Hinge down and grab the handles, chest up",
+      "Push the floor away and stand tall",
+      "Lower by pushing the hips back"
+    ],
+    "mistakes": [
+      "Rounding the lower back",
+      "Jerking the bar off the floor"
+    ],
+    "alternativeIds": [
+      "romanian-deadlift",
+      "squat"
+    ],
+    "animation": {
+      "type": "frames",
+      "src": [
+        "anim/trap-bar-deadlift/0.jpg",
+        "anim/trap-bar-deadlift/1.jpg"
+      ]
+    }
+  },
+  {
+    "id": "deadlift",
+    "name": "Deadlift",
+    "kind": "weighted",
+    "equipment": "barbell",
+    "weightStepKg": 5,
+    "startWeightKg": 40,
+    "primaryMuscles": [
+      "hamstrings"
+    ],
+    "secondaryMuscles": [
+      "glutes",
+      "lower back",
+      "upper back"
+    ],
+    "cues": [
+      "Bar over the middle of the feet, shins close",
+      "Grip just outside the legs, chest up, back flat",
+      "Push the floor away and stand up in one motion",
+      "Lower by hinging the hips back, bar close to the legs"
+    ],
+    "mistakes": [
+      "Rounding the lower back",
+      "Letting the bar drift away from the body"
+    ],
+    "alternativeIds": [
+      "romanian-deadlift",
+      "trap-bar-deadlift"
+    ],
+    "animation": {
+      "type": "frames",
+      "src": [
+        "anim/deadlift/0.jpg",
+        "anim/deadlift/1.jpg"
+      ]
+    }
+  },
+  {
+    "id": "single-leg-rdl",
+    "name": "Single-leg Romanian deadlift",
+    "kind": "weighted",
+    "equipment": "dumbbell",
+    "weightStepKg": 2.5,
+    "startWeightKg": 6,
+    "primaryMuscles": [
+      "hamstrings"
+    ],
+    "secondaryMuscles": [
+      "glutes",
+      "core"
+    ],
+    "cues": [
+      "Dumbbell in one hand, stand on the opposite leg",
+      "Hinge forward, the free leg extends back",
+      "Back flat, hips square to the floor",
+      "Squeeze the glute to stand, count reps per leg"
+    ],
+    "mistakes": [
+      "Hip rotating open",
+      "Rounding the back"
+    ],
+    "alternativeIds": [
+      "romanian-deadlift",
+      "dumbbell-rdl"
+    ],
+    "animation": {
+      "type": "frames",
+      "src": [
+        "anim/single-leg-rdl/0.jpg",
+        "anim/single-leg-rdl/1.jpg"
+      ]
+    }
+  },
+  {
+    "id": "dips",
+    "name": "Dips",
+    "kind": "bodyweight",
+    "equipment": "bodyweight",
+    "weightStepKg": 0,
+    "primaryMuscles": [
+      "triceps"
+    ],
+    "secondaryMuscles": [
+      "chest",
+      "shoulders"
+    ],
+    "cues": [
+      "Support yourself on parallel bars, arms straight",
+      "Lower until the upper arms are parallel to the floor",
+      "Elbows stay close to the body",
+      "Press back up to straight arms"
+    ],
+    "mistakes": [
+      "Going too deep and straining the shoulders",
+      "Flaring the elbows wide"
+    ],
+    "alternativeIds": [
+      "tricep-pushdown",
+      "bench-dip"
+    ],
+    "animation": {
+      "type": "frames",
+      "src": [
+        "anim/dips/0.jpg",
+        "anim/dips/1.jpg"
+      ]
+    }
+  },
+  {
+    "id": "cable-fly",
+    "name": "Cable fly",
+    "kind": "weighted",
+    "equipment": "cable",
+    "weightStepKg": 2.5,
+    "startWeightKg": 5,
+    "primaryMuscles": [
+      "chest"
+    ],
+    "secondaryMuscles": [
+      "shoulders"
+    ],
+    "cues": [
+      "Handles at chest height, step forward into a split stance",
+      "Slight bend in the elbows, keep it fixed",
+      "Bring the hands together in front of the chest",
+      "Open slowly until you feel a chest stretch"
+    ],
+    "mistakes": [
+      "Bending the elbows into a press",
+      "Leaning far forward"
+    ],
+    "alternativeIds": [
+      "dumbbell-fly",
+      "dumbbell-bench-press"
+    ],
+    "animation": {
+      "type": "frames",
+      "src": [
+        "anim/cable-fly/0.jpg",
+        "anim/cable-fly/1.jpg"
+      ]
+    }
+  },
+  {
+    "id": "dumbbell-fly",
+    "name": "Dumbbell fly",
+    "kind": "weighted",
+    "equipment": "dumbbell",
+    "weightStepKg": 2.5,
+    "startWeightKg": 6,
+    "primaryMuscles": [
+      "chest"
+    ],
+    "secondaryMuscles": [
+      "shoulders"
+    ],
+    "cues": [
+      "Lie on a bench, dumbbells over the chest, palms facing",
+      "Lower in a wide arc with slightly bent elbows",
+      "Stop when you feel a chest stretch",
+      "Squeeze the dumbbells back together"
+    ],
+    "mistakes": [
+      "Going too deep and straining the shoulders",
+      "Turning it into a press"
+    ],
+    "alternativeIds": [
+      "cable-fly",
+      "dumbbell-bench-press"
+    ],
+    "animation": {
+      "type": "frames",
+      "src": [
+        "anim/dumbbell-fly/0.jpg",
+        "anim/dumbbell-fly/1.jpg"
+      ]
+    }
+  },
+  {
+    "id": "machine-curl",
+    "name": "Machine bicep curl",
+    "kind": "weighted",
+    "equipment": "machine",
+    "weightStepKg": 2.5,
+    "startWeightKg": 15,
+    "primaryMuscles": [
+      "biceps"
+    ],
+    "secondaryMuscles": [
+      "forearms"
+    ],
+    "cues": [
+      "Elbows lined up with the pivot",
+      "Upper arms flat on the pad",
+      "Curl to full contraction and squeeze",
+      "Lower slowly to straight arms"
+    ],
+    "mistakes": [
+      "Lifting the elbows off the pad",
+      "Half reps at the bottom"
+    ],
+    "alternativeIds": [
+      "bicep-curl",
+      "dumbbell-curl"
+    ],
+    "animation": {
+      "type": "frames",
+      "src": [
+        "anim/machine-curl/0.jpg",
+        "anim/machine-curl/1.jpg"
+      ]
+    }
+  },
+  {
+    "id": "preacher-curl",
+    "name": "Preacher curl",
+    "kind": "weighted",
+    "equipment": "barbell",
+    "weightStepKg": 2.5,
+    "startWeightKg": 10,
+    "primaryMuscles": [
+      "biceps"
+    ],
+    "secondaryMuscles": [
+      "forearms"
+    ],
+    "cues": [
+      "Upper arms flat on the pad, armpits at the top edge",
+      "Curl the bar up without lifting the elbows",
+      "Squeeze at the top",
+      "Lower slowly, stop just before locking out"
+    ],
+    "mistakes": [
+      "Dropping the weight on the way down",
+      "Lifting the elbows off the pad"
+    ],
+    "alternativeIds": [
+      "bicep-curl",
+      "ez-bar-curl"
+    ],
+    "animation": {
+      "type": "frames",
+      "src": [
+        "anim/preacher-curl/0.jpg",
+        "anim/preacher-curl/1.jpg"
+      ]
+    }
+  },
+  {
+    "id": "upright-row",
+    "name": "Upright row",
+    "kind": "weighted",
+    "equipment": "barbell",
+    "weightStepKg": 2.5,
+    "startWeightKg": 15,
+    "primaryMuscles": [
+      "shoulders"
+    ],
+    "secondaryMuscles": [
+      "traps",
+      "biceps"
+    ],
+    "cues": [
+      "Shoulder-width grip, bar at the thighs",
+      "Pull the elbows up and out to shoulder height",
+      "Bar travels close to the body",
+      "Lower slowly"
+    ],
+    "mistakes": [
+      "Pulling the elbows above the shoulders",
+      "Shrugging and swinging"
+    ],
+    "alternativeIds": [
+      "lateral-raise",
+      "cable-lateral-raise"
+    ],
+    "animation": {
+      "type": "frames",
+      "src": [
+        "anim/upright-row/0.jpg",
+        "anim/upright-row/1.jpg"
+      ]
+    }
+  }
+]

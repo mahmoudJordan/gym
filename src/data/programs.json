@@ -1,0 +1,41 @@
+[
+  {
+    "id": "full-body-starter",
+    "name": "Full Body Starter",
+    "description": "Three full-body sessions a week. Workouts A and B alternate across your training days: A, B, A one week, then B, A, B the next.",
+    "bestFor": "Complete beginners",
+    "daysPerWeek": 3,
+    "defaultDays": [
+      "mon",
+      "wed",
+      "fri"
+    ],
+    "rotation": {
+      "workoutIds": [
+        "fbs-a",
+        "fbs-b"
+      ]
+    }
+  },
+  {
+    "id": "upper-lower",
+    "name": "Upper / Lower",
+    "description": "Four sessions a week split by body part: Upper 1, Lower 1, Upper 2, Lower 2 rotate across your training days.",
+    "bestFor": "Beginners who want more gym days",
+    "daysPerWeek": 4,
+    "defaultDays": [
+      "mon",
+      "tue",
+      "thu",
+      "fri"
+    ],
+    "rotation": {
+      "workoutIds": [
+        "ul-upper-1",
+        "ul-lower-1",
+        "ul-upper-2",
+        "ul-lower-2"
+      ]
+    }
+  }
+]

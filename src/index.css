@@ -1,0 +1,77 @@
+@import "tailwindcss";
+@import "@fontsource/barlow-condensed/600.css";
+@import "@fontsource/barlow-condensed/700.css";
+@import "@fontsource/inter/400.css";
+@import "@fontsource/inter/500.css";
+@import "@fontsource/inter/600.css";
+
+/* Design tokens: dark theme only in v1 (see build plan, "Design direction"). */
+@theme {
+  --color-bg: #0B0B0F;
+  --color-card: #16161D;
+  --color-card-2: #22222C;
+  --color-card-3: #2E2E3A;
+  --color-volt: #C6FF3D;
+  --color-volt-dim: #9CCF2A;
+  --color-ink: #F4F4F8;
+  --color-ink-2: #C9C9D6;
+  --color-muted: #A7A7B8;
+  --color-danger: #FF5C5C;
+  --font-display: "Barlow Condensed", "Oswald", "Arial Narrow", sans-serif;
+  --font-body: "Inter", system-ui, sans-serif;
+  --radius-card: 16px;
+  --spacing-tap: 56px;
+}
+
+@layer base {
+  html, body, #root { height: 100%; }
+  html { background: var(--color-bg); color-scheme: dark; }
+  body {
+    margin: 0;
+    font-family: var(--font-body);
+    color: var(--color-ink);
+    background: var(--color-bg);
+    -webkit-font-smoothing: antialiased;
+    -webkit-tap-highlight-color: transparent;
+    overscroll-behavior-y: none;
+    user-select: none;
+    -webkit-user-select: none;
+  }
+  button { font: inherit; color: inherit; touch-action: manipulation; }
+  input { font: inherit; }
+
+  /* Phone-width column on desktop. */
+  .phone {
+    width: 100%;
+    max-width: 430px;
+    margin: 0 auto;
+    min-height: 100dvh;
+    position: relative;
+    background: var(--color-bg);
+  }
+  @media (min-width: 600px) {
+    body { background: #050507; }
+    .phone { box-shadow: 0 0 0 1px #1c1c25, 0 30px 80px rgba(0,0,0,.6); }
+  }
+}
+
+/* Component classes live in the components layer so utilities (bg-volt, p-4…) can override them. */
+@layer components {
+  .display { font-family: var(--font-display); font-weight: 700; letter-spacing: -0.01em; line-height: 1; }
+  .tap { min-width: var(--spacing-tap); min-height: var(--spacing-tap); }
+  .card { background: var(--color-card); border-radius: var(--radius-card); }
+  .safe-top { padding-top: env(safe-area-inset-top); }
+  .safe-bottom { padding-bottom: env(safe-area-inset-bottom); }
+  .btn-press { transition: transform 120ms ease, filter 120ms ease; }
+  .btn-press:active { transform: scale(0.96); filter: brightness(1.08); }
+}
+
+/* Animation player cross-fade between the start and end frame. */
+@keyframes frame-fade { 0%, 40% { opacity: 1; } 50%, 90% { opacity: 0; } 100% { opacity: 1; } }
+.frame-a { animation: frame-fade 2.4s ease-in-out infinite; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+  .frame-a { animation: frame-fade 4s steps(1) infinite !important; animation-duration: 4s !important; }
+}
+::-webkit-scrollbar { display: none; }

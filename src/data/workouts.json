@@ -1,0 +1,68 @@
+[
+  {
+    "id": "fbs-a", "programId": "full-body-starter", "name": "Workout A",
+    "items": [
+      { "exerciseId": "squat", "sets": 3, "repMin": 8, "repMax": 10, "restSeconds": 120 },
+      { "exerciseId": "bench-press", "sets": 3, "repMin": 8, "repMax": 10, "restSeconds": 120 },
+      { "exerciseId": "lat-pulldown", "sets": 3, "repMin": 10, "repMax": 12, "restSeconds": 90 },
+      { "exerciseId": "lateral-raise", "sets": 3, "repMin": 12, "repMax": 15, "restSeconds": 60 },
+      { "exerciseId": "bicep-curl", "sets": 3, "repMin": 10, "repMax": 12, "restSeconds": 60 },
+      { "exerciseId": "plank", "sets": 3, "repMin": 30, "repMax": 45, "restSeconds": 60 }
+    ]
+  },
+  {
+    "id": "fbs-b", "programId": "full-body-starter", "name": "Workout B",
+    "items": [
+      { "exerciseId": "romanian-deadlift", "sets": 3, "repMin": 8, "repMax": 10, "restSeconds": 120 },
+      { "exerciseId": "overhead-press", "sets": 3, "repMin": 8, "repMax": 10, "restSeconds": 120 },
+      { "exerciseId": "seated-cable-row", "sets": 3, "repMin": 10, "repMax": 12, "restSeconds": 90 },
+      { "exerciseId": "leg-press", "sets": 3, "repMin": 10, "repMax": 12, "restSeconds": 90 },
+      { "exerciseId": "tricep-pushdown", "sets": 3, "repMin": 10, "repMax": 12, "restSeconds": 60 },
+      { "exerciseId": "hanging-knee-raise", "sets": 3, "repMin": 10, "repMax": 12, "restSeconds": 60 }
+    ]
+  },
+  {
+    "id": "ul-upper-1", "programId": "upper-lower", "name": "Upper 1",
+    "items": [
+      { "exerciseId": "bench-press", "sets": 3, "repMin": 8, "repMax": 10, "restSeconds": 120 },
+      { "exerciseId": "seated-cable-row", "sets": 3, "repMin": 10, "repMax": 12, "restSeconds": 90 },
+      { "exerciseId": "overhead-press", "sets": 3, "repMin": 8, "repMax": 10, "restSeconds": 120 },
+      { "exerciseId": "lat-pulldown", "sets": 3, "repMin": 10, "repMax": 12, "restSeconds": 90 },
+      { "exerciseId": "bicep-curl", "sets": 3, "repMin": 10, "repMax": 12, "restSeconds": 60 },
+      { "exerciseId": "tricep-pushdown", "sets": 3, "repMin": 10, "repMax": 12, "restSeconds": 60 }
+    ]
+  },
+  {
+    "id": "ul-lower-1", "programId": "upper-lower", "name": "Lower 1",
+    "items": [
+      { "exerciseId": "squat", "sets": 3, "repMin": 8, "repMax": 10, "restSeconds": 120 },
+      { "exerciseId": "romanian-deadlift", "sets": 3, "repMin": 8, "repMax": 10, "restSeconds": 120 },
+      { "exerciseId": "leg-press", "sets": 3, "repMin": 10, "repMax": 12, "restSeconds": 90 },
+      { "exerciseId": "leg-curl", "sets": 3, "repMin": 10, "repMax": 12, "restSeconds": 60 },
+      { "exerciseId": "standing-calf-raise", "sets": 3, "repMin": 12, "repMax": 15, "restSeconds": 60 },
+      { "exerciseId": "plank", "sets": 3, "repMin": 30, "repMax": 45, "restSeconds": 60 }
+    ]
+  },
+  {
+    "id": "ul-upper-2", "programId": "upper-lower", "name": "Upper 2",
+    "items": [
+      { "exerciseId": "incline-dumbbell-press", "sets": 3, "repMin": 8, "repMax": 10, "restSeconds": 120 },
+      { "exerciseId": "bent-over-row", "sets": 3, "repMin": 8, "repMax": 10, "restSeconds": 120 },
+      { "exerciseId": "lateral-raise", "sets": 3, "repMin": 12, "repMax": 15, "restSeconds": 60 },
+      { "exerciseId": "face-pull", "sets": 3, "repMin": 12, "repMax": 15, "restSeconds": 60 },
+      { "exerciseId": "hammer-curl", "sets": 3, "repMin": 10, "repMax": 12, "restSeconds": 60 },
+      { "exerciseId": "overhead-tricep-extension", "sets": 3, "repMin": 10, "repMax": 12, "restSeconds": 60 }
+    ]
+  },
+  {
+    "id": "ul-lower-2", "programId": "upper-lower", "name": "Lower 2",
+    "items": [
+      { "exerciseId": "dumbbell-lunge", "sets": 3, "repMin": 8, "repMax": 10, "restSeconds": 90 },
+      { "exerciseId": "hip-thrust", "sets": 3, "repMin": 8, "repMax": 10, "restSeconds": 120 },
+      { "exerciseId": "leg-extension", "sets": 3, "repMin": 10, "repMax": 12, "restSeconds": 60 },
+      { "exerciseId": "seated-leg-curl", "sets": 3, "repMin": 10, "repMax": 12, "restSeconds": 60 },
+      { "exerciseId": "seated-calf-raise", "sets": 3, "repMin": 12, "repMax": 15, "restSeconds": 60 },
+      { "exerciseId": "hanging-knee-raise", "sets": 3, "repMin": 10, "repMax": 12, "restSeconds": 60 }
+    ]
+  }
+]

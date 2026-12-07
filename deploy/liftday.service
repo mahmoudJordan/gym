@@ -1,0 +1,25 @@
+[Unit]
+Description=LiftDay (accounts, sync and static app)
+After=network.target
+
+[Service]
+User=www-data
+Group=www-data
+WorkingDirectory=/opt/liftday/server
+Environment=NODE_ENV=production
+Environment=PORT=3100
+Environment=HOST=127.0.0.1
+Environment=LIFTDAY_DB=/opt/liftday/data/liftday.sqlite
+Environment=LIFTDAY_STATIC=/opt/liftday/dist
+ExecStart=/opt/node24/bin/node /opt/liftday/server/index.js
+Restart=always
+RestartSec=3
+MemoryMax=200M
+NoNewPrivileges=true
+ProtectSystem=strict
+ReadWritePaths=/opt/liftday/data
+ProtectHome=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

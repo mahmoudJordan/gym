@@ -1,0 +1,71 @@
+import { expect, test, type Page } from '@playwright/test'
+
+async function onboard(page: Page) {
+  await page.goto('/')
+  await expect(page.getByText('Welcome to')).toBeVisible()
+  await page.getByRole('button', { name: 'Continue' }).click()
+  await page.getByRole('button', { name: 'Continue' }).click()
+  await page.getByRole('button', { name: "Let's lift" }).click()
+}
+
+test('onboarding lets the user pick training days and the week strip follows them', async ({ page }) => {
+  await page.goto('/')
+  await page.getByRole('button', { name: 'Continue' }).click()
+  // Default Mon/Wed/Fri; switch to Tue/Thu/Sat/Sun → Upper / Lower suggested.
+  for (const d of ['Mon', 'Wed', 'Fri', 'Tue', 'Thu', 'Sat', 'Sun']) await page.getByRole('button', { name: d }).click()
+  await expect(page.getByText('we suggest Upper / Lower')).toBeVisible()
+  await page.getByRole('button', { name: 'Continue' }).click()
+  await expect(page.getByRole('heading', { name: 'Upper / Lower' })).toBeVisible()
+  await page.getByRole('button', { name: "Let's lift" }).click()
+  await expect(page.getByRole('tab', { name: /^Mon .*, rest$/ })).toBeVisible()
+  await expect(page.getByRole('tab', { name: /^Tue .*, (today|missed|upcoming|done)$/ })).toBeVisible()
+  await page.getByRole('tab', { name: /^Sun / }).click()
+  await expect(page.getByRole('heading', { name: /Lower|Upper/ })).toBeVisible()
+})
+
+test('create an account, log a workout, and see it synced on a fresh device', async ({ browser }) => {
+  const email = `e2e-${Date.now()}@example.com`
+  const password = 'correct-horse-battery'
+
+  // Device 1: sign up, then do a workout.
+  const ctx1 = await browser.newContext()
+  const page = await ctx1.newPage()
+  await onboard(page)
+  await page.getByRole('link', { name: 'Settings' }).click()
+  await page.getByRole('link', { name: /Account/ }).click()
+  await page.getByLabel('Email').fill(email)
+  await page.getByLabel(/Password/).fill(password)
+  await page.getByRole('button', { name: 'Create account', exact: true }).last().click()
+  await expect(page.getByText('Signed in as')).toBeVisible()
+  await expect(page.getByText(/Synced/)).toBeVisible({ timeout: 10_000 })
+
+  await page.getByRole('link', { name: 'Today' }).click()
+  await page.getByRole('tab', { name: /^Mon / }).click()
+  await page.getByRole('button', { name: /^Start/ }).click()
+  await page.getByTestId('done').click()
+  await page.getByTestId('skip-rest').click()
+  await expect(page.getByTestId('skip-rest')).toBeHidden()
+  await page.getByRole('button', { name: 'Exercise list' }).click()
+  await page.getByRole('button', { name: 'Finish workout now' }).click()
+  await expect(page.getByText('What you did')).toBeVisible()
+  await page.getByRole('button', { name: 'Done' }).click()
+  await page.getByRole('link', { name: 'Settings' }).click()
+  await expect(page.getByText(/· synced/)).toBeVisible({ timeout: 10_000 })
+  await ctx1.close()
+
+  // Device 2: fresh storage, sign in, the workout and the last weights are there.
+  const ctx2 = await browser.newContext()
+  const page2 = await ctx2.newPage()
+  await onboard(page2)
+  await page2.getByRole('link', { name: 'Settings' }).click()
+  await page2.getByRole('link', { name: /Account/ }).click()
+  await page2.getByRole('button', { name: 'Sign in', exact: true }).first().click()
+  await page2.getByLabel('Email').fill(email)
+  await page2.getByLabel(/Password/).fill(password)
+  await page2.getByRole('button', { name: 'Sign in', exact: true }).last().click()
+  await expect(page2.getByText('Signed in as')).toBeVisible()
+  await expect(page2.getByText(/Synced/)).toBeVisible({ timeout: 10_000 })
+  await page2.getByRole('link', { name: 'Progress' }).click()
+  await expect(page2.getByTestId('workouts-count')).toHaveText('1')
+  await ctx2.close()
+})
