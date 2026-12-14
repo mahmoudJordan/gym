@@ -50,10 +50,10 @@ describe('weekStrip and missed days', () => {
 })
 
 describe('suggestProgramId', () => {
-  it('suggests full body up to three days and upper/lower from four', () => {
+  it('suggests full body up to three days and the gym plan from four', () => {
     expect(suggestProgramId(PROGRAMS, 2)).toBe('full-body-starter')
     expect(suggestProgramId(PROGRAMS, 3)).toBe('full-body-starter')
-    expect(suggestProgramId(PROGRAMS, 4)).toBe('upper-lower')
-    expect(suggestProgramId(PROGRAMS, 6)).toBe('upper-lower')
+    expect(suggestProgramId(PROGRAMS, 4)).toBe('gym-4-day')
+    expect(suggestProgramId(PROGRAMS, 6)).toBe('gym-4-day')
   })
 })

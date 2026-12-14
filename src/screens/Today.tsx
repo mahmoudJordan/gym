@@ -119,7 +119,7 @@ export function Today() {
                     <div className="flex-1 min-w-0">
                       <div className="font-semibold text-lg leading-tight">{ex.name}</div>
                       <div className="text-ink-2 mt-0.5">
-                        {item.sets} × {item.repMin}–{item.repMax}{repUnit}
+                        {item.sets} × {item.repMin === item.repMax ? item.repMax : `${item.repMin}–${item.repMax}`}{repUnit}
                         {last && <span className="text-muted"> · last {formatLastTime(last, ex, (kg) => formatWeight(kg, settings.units))}</span>}
                       </div>
                     </div>

@@ -74,7 +74,7 @@ test('the rest timer reaches zero and moves to the next set', async ({ page }) =
   await page.getByTestId('done').click()
   const dialog = page.getByRole('dialog', { name: 'Rest timer' })
   await expect(dialog).toBeVisible()
-  // −15 s eight times brings a 120 s rest down to the 1 s floor.
+  // −15 s eight times brings a 90 s rest down to the 1 s floor.
   const minus = page.getByRole('button', { name: '−15 s' })
   for (let i = 0; i < 8; i++) await minus.click()
   await expect(dialog).toBeHidden({ timeout: 10_000 })
@@ -134,4 +134,33 @@ test('exercise actions: later, restart, switch and jump', async ({ page }) => {
   await expect(page.getByRole('dialog').getByText('0 of 3 sets')).toHaveCount(await rows.count())
   await rows.last().getByRole('button').first().click()
   await expect(title).toHaveText(first)
+})
+
+test('the gym plan is the default program, and older installs are switched to it once', async ({ page }) => {
+  await onboardAndOpenMonday(page)
+  await expect(page.getByText('Gym Plan')).toBeVisible()
+  await expect(page.getByRole('heading', { name: 'Day 1 · Upper' })).toBeVisible()
+  await expect(page.getByRole('link', { name: /Machine chest press 3 × 10/ })).toBeVisible()
+  await page.getByRole('tab', { name: /^Fri / }).click()
+  await expect(page.getByRole('heading', { name: 'Day 4 · Lower' })).toBeVisible()
+
+  // Simulate an install from before the gym plan: old program, no content version.
+  await page.evaluate(async () => {
+    const open = indexedDB.open('liftday')
+    const db: IDBDatabase = await new Promise((res, rej) => { open.onsuccess = () => res(open.result); open.onerror = () => rej(open.error) })
+    const store = db.transaction('settings', 'readwrite').objectStore('settings')
+    const cur: Record<string, unknown> = await new Promise((res) => { const r = store.get('settings'); r.onsuccess = () => res(r.result) })
+    delete cur.contentVersion
+    await new Promise((res) => { const r = store.put({ ...cur, programId: 'full-body-starter', trainingDays: ['mon', 'wed', 'fri'] }); r.onsuccess = () => res(null) })
+    db.close()
+  })
+  await page.reload()
+  await expect(page.getByText('Gym Plan')).toBeVisible()
+
+  // A later manual choice sticks.
+  await page.getByRole('link', { name: 'Settings' }).click()
+  await page.getByRole('button', { name: /Full Body Starter/ }).click()
+  await page.reload()
+  await page.getByRole('link', { name: 'Today' }).click()
+  await expect(page.getByText('Full Body Starter')).toBeVisible()
 })

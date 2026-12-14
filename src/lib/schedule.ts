@@ -75,10 +75,10 @@ export function nextTrainingDay(program: Program, days: Weekday[], today: Date):
   return null
 }
 
-/** Suggest a program for a number of training days: 1–3 days → full body, 4+ → upper/lower. */
+/** Suggest a program for a number of training days: 1–3 days → full body, 4+ → the first four-day program listed. */
 export function suggestProgramId(programs: Program[], dayCount: number): string {
   const sorted = [...programs].sort((a, b) => a.daysPerWeek - b.daysPerWeek)
   let best = sorted[0]
-  for (const p of sorted) if (p.daysPerWeek <= Math.max(1, dayCount)) best = p
+  for (const p of sorted) if (p.daysPerWeek <= Math.max(1, dayCount) && p.daysPerWeek > best.daysPerWeek) best = p
   return best.id
 }

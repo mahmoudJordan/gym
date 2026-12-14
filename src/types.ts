@@ -94,13 +94,15 @@ export interface Settings {
   sound: boolean
   vibration: boolean
   onboardingDone: boolean
+  /** Bumped when the bundled programs change; see the migration in store/settings.ts. Absent on installs from before it existed. */
+  contentVersion?: number
 }
 
 export const DEFAULT_SETTINGS: Settings = {
   id: 'settings',
   units: 'kg',
-  programId: 'full-body-starter',
-  trainingDays: ['mon', 'wed', 'fri'],
+  programId: 'gym-4-day',
+  trainingDays: ['mon', 'tue', 'thu', 'fri'],
   defaultRestSeconds: 90,
   sound: true,
   vibration: true,

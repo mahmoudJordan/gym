@@ -1,5 +1,26 @@
 [
   {
+    "id": "gym-4-day",
+    "name": "Gym Plan",
+    "description": "The beginner plan from your gym's poster. Four sessions a week: Upper 1, Lower 1, rest, Upper 2, Lower 2, then two rest days.",
+    "bestFor": "Your gym's 4-day beginner program",
+    "daysPerWeek": 4,
+    "defaultDays": [
+      "mon",
+      "tue",
+      "thu",
+      "fri"
+    ],
+    "rotation": {
+      "workoutIds": [
+        "gym-upper-1",
+        "gym-lower-1",
+        "gym-upper-2",
+        "gym-lower-2"
+      ]
+    }
+  },
+  {
     "id": "full-body-starter",
     "name": "Full Body Starter",
     "description": "Three full-body sessions a week. Workouts A and B alternate across your training days: A, B, A one week, then B, A, B the next.",

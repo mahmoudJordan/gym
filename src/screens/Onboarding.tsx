@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
-import { PROGRAMS, WORKOUTS, getExercise } from '../data'
-import type { Units, Weekday } from '../types'
+import { PROGRAMS, WORKOUTS, getExercise, getProgram } from '../data'
+import { DEFAULT_SETTINGS, type Units, type Weekday } from '../types'
 import { useSettings } from '../store/settings'
 import { Button } from '../components/Button'
 import { DayPicker } from '../components/DayPicker'
@@ -13,7 +13,7 @@ export function Onboarding() {
   const update = useSettings((s) => s.update)
   const [step, setStep] = useState(0)
   const [units, setUnits] = useState<Units>('kg')
-  const [days, setDays] = useState<Weekday[]>(['mon', 'wed', 'fri'])
+  const [days, setDays] = useState<Weekday[]>(DEFAULT_SETTINGS.trainingDays)
   const [programId, setProgramId] = useState(PROGRAMS[0].id)
   const program = PROGRAMS.find((p) => p.id === programId) ?? PROGRAMS[0]
 
@@ -68,14 +68,13 @@ export function Onboarding() {
             {step === 1 && (
               <>
                 <h1 className="display text-5xl leading-none">Which days can you train?</h1>
-                <p className="text-ink-2 mt-4 text-lg">Pick the days that fit your week. Three is plenty to start; you can change this later.</p>
+                <p className="text-ink-2 mt-4 text-lg">Pick the days that fit your week. The gym plan uses four; you can change this later.</p>
                 <div className="mt-8">
                   <DayPicker value={days} onChange={setDays} />
                 </div>
                 <p className="text-ink-2 mt-5 font-medium">
                   {days.length === 0 && 'Pick at least one day.'}
-                  {days.length > 0 && days.length <= 3 && `${days.length} day${days.length > 1 ? 's' : ''} a week: we suggest Full Body Starter.`}
-                  {days.length >= 4 && `${days.length} days a week: we suggest Upper / Lower.`}
+                  {days.length > 0 && `${days.length} day${days.length > 1 ? 's' : ''} a week: we suggest ${getProgram(suggestProgramId(PROGRAMS, days.length)).name}.`}
                 </p>
               </>
             )}

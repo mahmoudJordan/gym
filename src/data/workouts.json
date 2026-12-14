@@ -1,5 +1,45 @@
 [
   {
+    "id": "gym-upper-1", "programId": "gym-4-day", "name": "Day 1 · Upper",
+    "items": [
+      { "exerciseId": "machine-chest-press", "sets": 3, "repMin": 10, "repMax": 10, "restSeconds": 90 },
+      { "exerciseId": "lat-pulldown", "sets": 3, "repMin": 10, "repMax": 10, "restSeconds": 90 },
+      { "exerciseId": "machine-shoulder-press", "sets": 3, "repMin": 10, "repMax": 10, "restSeconds": 90 },
+      { "exerciseId": "dumbbell-curl", "sets": 3, "repMin": 12, "repMax": 12, "restSeconds": 60 },
+      { "exerciseId": "tricep-pushdown", "sets": 3, "repMin": 12, "repMax": 12, "restSeconds": 60 }
+    ]
+  },
+  {
+    "id": "gym-lower-1", "programId": "gym-4-day", "name": "Day 2 · Lower",
+    "items": [
+      { "exerciseId": "bodyweight-squat", "sets": 3, "repMin": 12, "repMax": 12, "restSeconds": 90 },
+      { "exerciseId": "dumbbell-lunge", "sets": 3, "repMin": 10, "repMax": 10, "restSeconds": 90 },
+      { "exerciseId": "leg-press", "sets": 3, "repMin": 10, "repMax": 10, "restSeconds": 90 },
+      { "exerciseId": "leg-curl", "sets": 3, "repMin": 12, "repMax": 12, "restSeconds": 60 },
+      { "exerciseId": "standing-calf-raise", "sets": 3, "repMin": 15, "repMax": 15, "restSeconds": 60 }
+    ]
+  },
+  {
+    "id": "gym-upper-2", "programId": "gym-4-day", "name": "Day 3 · Upper",
+    "items": [
+      { "exerciseId": "bench-press", "sets": 3, "repMin": 10, "repMax": 10, "restSeconds": 90 },
+      { "exerciseId": "seated-cable-row", "sets": 3, "repMin": 10, "repMax": 10, "restSeconds": 90 },
+      { "exerciseId": "lateral-raise", "sets": 3, "repMin": 12, "repMax": 12, "restSeconds": 60 },
+      { "exerciseId": "hammer-curl", "sets": 3, "repMin": 12, "repMax": 12, "restSeconds": 60 },
+      { "exerciseId": "dips", "sets": 3, "repMin": 10, "repMax": 10, "restSeconds": 60 }
+    ]
+  },
+  {
+    "id": "gym-lower-2", "programId": "gym-4-day", "name": "Day 4 · Lower",
+    "items": [
+      { "exerciseId": "squat", "sets": 3, "repMin": 10, "repMax": 10, "restSeconds": 90 },
+      { "exerciseId": "romanian-deadlift", "sets": 3, "repMin": 10, "repMax": 10, "restSeconds": 90 },
+      { "exerciseId": "leg-extension", "sets": 3, "repMin": 12, "repMax": 12, "restSeconds": 60 },
+      { "exerciseId": "glute-bridge", "sets": 3, "repMin": 12, "repMax": 12, "restSeconds": 60 },
+      { "exerciseId": "standing-calf-raise", "sets": 3, "repMin": 15, "repMax": 15, "restSeconds": 60 }
+    ]
+  },
+  {
     "id": "fbs-a", "programId": "full-body-starter", "name": "Workout A",
     "items": [
       { "exerciseId": "squat", "sets": 3, "repMin": 8, "repMax": 10, "restSeconds": 120 },

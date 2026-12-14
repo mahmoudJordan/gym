@@ -189,7 +189,7 @@ export function WorkoutScreen() {
                 <Stepper
                   label={repsLabel}
                   value={String(active.draft.reps)}
-                  hint={`target ${item.repMin}–${item.repMax}`}
+                  hint={item.repMin === item.repMax ? `target ${item.repMax}` : `target ${item.repMin}–${item.repMax}`}
                   onMinus={() => store().stepReps(-1)}
                   onPlus={() => store().stepReps(1)}
                   onTapValue={() => setPad('reps')}
